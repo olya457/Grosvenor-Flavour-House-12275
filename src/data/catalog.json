@@ -1,0 +1,2491 @@
+{
+  "snacks": [
+    {
+      "id": "snacks-1",
+      "name": "Dark Chocolate Truffles",
+      "category": "Dessert",
+      "price": 6.5,
+      "description": "Four handmade-style dark chocolate ganache truffles, rolled in fine cocoa powder and finished with a delicate sprinkle of sea salt. Rich, smooth and intensely chocolatey, with a slightly bitter cocoa finish.",
+      "ingredients": [
+        "70% dark chocolate",
+        "double cream",
+        "cocoa powder",
+        "unsalted butter",
+        "sea salt"
+      ],
+      "allergens": "Milk, soya. May contain nuts.",
+      "pairing": "Yorkshire Velvet Oat Stout"
+    },
+    {
+      "id": "snacks-2",
+      "name": "Traditional Mini Pork Pies",
+      "category": "British Classics",
+      "price": 7.5,
+      "description": "Three individual pork pies made with traditional hot-water crust pastry and a seasoned British pork filling. Served at room temperature with English mustard and a small portion of tangy apple chutney.",
+      "ingredients": [
+        "British pork",
+        "wheat flour",
+        "pork fat",
+        "pork stock",
+        "black pepper",
+        "English mustard",
+        "apple chutney"
+      ],
+      "allergens": "Wheat (gluten), mustard. Chutney may contain sulphites.",
+      "pairing": "Kentish Heritage Pale Ale"
+    },
+    {
+      "id": "snacks-3",
+      "name": "Scotch Egg & Piccalilli",
+      "category": "British Classics",
+      "price": 8.2,
+      "description": "A traditional Scotch egg made with a soft-boiled free-range egg, wrapped in seasoned pork sausage meat and coated in golden breadcrumbs. Served halved with homemade-style piccalilli featuring crunchy vegetables and a tangy mustard dressing.",
+      "ingredients": [
+        "Free-range egg",
+        "pork sausage meat",
+        "breadcrumbs",
+        "cauliflower",
+        "cucumber",
+        "mustard",
+        "cider vinegar"
+      ],
+      "allergens": "Eggs, wheat (gluten), mustard.",
+      "pairing": "Thames Reach Pale Ale"
+    },
+    {
+      "id": "snacks-4",
+      "name": "Mature Cheddar & Onion Chutney",
+      "category": "Cheese & Charcuterie",
+      "price": 7.2,
+      "description": "A generous portion of mature British Cheddar served with slow-cooked caramelised onion chutney, crisp oat biscuits and a small garnish of fresh apple. The sharpness of the cheese is balanced by the chutney's gentle sweetness.",
+      "ingredients": [
+        "Mature Cheddar",
+        "red onions",
+        "brown sugar",
+        "cider vinegar",
+        "oat biscuits",
+        "fresh apple"
+      ],
+      "allergens": "Milk, gluten-containing cereals. Chutney may contain sulphites.",
+      "pairing": "Copper Lane Best Bitter"
+    },
+    {
+      "id": "snacks-5",
+      "name": "Smoked Ham Hock Croquettes",
+      "category": "Hot Snacks",
+      "price": 8.5,
+      "description": "Four golden croquettes filled with slow-cooked smoked ham hock, creamy potato and a touch of wholegrain mustard. Coated in crisp breadcrumbs and served with a small portion of mustard mayonnaise.",
+      "ingredients": [
+        "Smoked ham hock",
+        "potato",
+        "butter",
+        "wholegrain mustard",
+        "breadcrumbs",
+        "egg",
+        "mayonnaise"
+      ],
+      "allergens": "Wheat (gluten), milk, eggs, mustard.",
+      "pairing": "Dockside London Porter"
+    },
+    {
+      "id": "snacks-6",
+      "name": "Smoked Salmon Oatcakes",
+      "category": "Seafood",
+      "price": 9.2,
+      "description": "Traditional Scottish oatcakes topped with delicate slices of cold-smoked salmon, lemon cream cheese and finely chopped fresh dill. Served with a lemon wedge for a bright, refreshing finish.",
+      "ingredients": [
+        "Smoked salmon",
+        "Scottish oatcakes",
+        "cream cheese",
+        "lemon",
+        "fresh dill",
+        "cracked black pepper"
+      ],
+      "allergens": "Fish, milk, oats (may contain gluten).",
+      "pairing": "Highland Golden Ale"
+    },
+    {
+      "id": "snacks-7",
+      "name": "Mini Haggis Bonbons",
+      "category": "British Classics",
+      "price": 8.4,
+      "description": "Four bite-sized haggis bonbons coated in crisp golden breadcrumbs and served with a smooth black pepper cream sauce. The filling combines traditional savoury spices with a rich, earthy character.",
+      "ingredients": [
+        "Traditional haggis",
+        "oatmeal",
+        "breadcrumbs",
+        "egg",
+        "double cream",
+        "black pepper",
+        "butter"
+      ],
+      "allergens": "Gluten-containing cereals, eggs, milk.",
+      "pairing": "Edinburgh Amber Heavy"
+    },
+    {
+      "id": "snacks-8",
+      "name": "Sticky Toffee Pudding Bites",
+      "category": "Dessert",
+      "price": 6.8,
+      "description": "Three warm miniature date sponge cakes served with a rich toffee sauce and a small spoonful of vanilla cream. Soft, moist and deeply caramelised, offering a classic British dessert in a tasting-sized portion.",
+      "ingredients": [
+        "Dates",
+        "wheat flour",
+        "eggs",
+        "butter",
+        "dark brown sugar",
+        "double cream",
+        "vanilla"
+      ],
+      "allergens": "Wheat (gluten), eggs, milk.",
+      "pairing": "Highland Wee Heavy Reserve"
+    },
+    {
+      "id": "snacks-9",
+      "name": "Salted Pretzel Bites",
+      "category": "Light Bites",
+      "price": 5.2,
+      "description": "Warm, soft pretzel pieces with a golden crust, sprinkled with coarse sea salt and served with a mild cheese and mustard dipping sauce. A simple savoury snack designed to complement crisp and hop-forward beers.",
+      "ingredients": [
+        "Wheat flour",
+        "yeast",
+        "sea salt",
+        "butter",
+        "Cheddar cheese",
+        "Dijon mustard",
+        "milk"
+      ],
+      "allergens": "Wheat (gluten), milk, mustard.",
+      "pairing": "Bohemian Meadow Pilsner"
+    },
+    {
+      "id": "snacks-10",
+      "name": "Mini Fish Goujons",
+      "category": "Seafood",
+      "price": 8.9,
+      "description": "Tender strips of white fish coated in lightly seasoned golden breadcrumbs and served with traditional tartare sauce and fresh lemon. Crisp on the outside and flaky inside, with a delicate savoury flavour.",
+      "ingredients": [
+        "White fish fillet",
+        "wheat breadcrumbs",
+        "egg",
+        "mayonnaise",
+        "capers",
+        "gherkins",
+        "parsley",
+        "lemon"
+      ],
+      "allergens": "Fish, wheat (gluten), eggs, mustard.",
+      "pairing": "English Garden Golden Ale"
+    },
+    {
+      "id": "snacks-11",
+      "name": "Lemon & Herb Chicken Skewers",
+      "category": "Hot Snacks",
+      "price": 8.7,
+      "description": "Three grilled chicken skewers marinated in lemon juice, olive oil, garlic and Mediterranean herbs. Served with a small portion of herb yoghurt dressing and a fresh parsley garnish.",
+      "ingredients": [
+        "Chicken breast",
+        "lemon juice",
+        "olive oil",
+        "garlic",
+        "rosemary",
+        "thyme",
+        "Greek yoghurt"
+      ],
+      "allergens": "Milk.",
+      "pairing": "Pacific Coast Pale Ale"
+    },
+    {
+      "id": "snacks-12",
+      "name": "Mango & Chilli Chicken Bites",
+      "category": "Spiced Bites",
+      "price": 8.8,
+      "description": "Crispy chicken pieces coated in a lightly sweet mango and chilli glaze, finished with toasted sesame seeds and spring onions. The combination of fruity sweetness and gentle heat works particularly well with aromatic, tropical-style beers.",
+      "ingredients": [
+        "Chicken breast",
+        "mango purée",
+        "sweet chilli sauce",
+        "wheat flour",
+        "sesame seeds",
+        "spring onions",
+        "soy sauce"
+      ],
+      "allergens": "Wheat (gluten), soya, sesame.",
+      "pairing": "Tropical Haze IPA"
+    },
+    {
+      "id": "snacks-13",
+      "name": "Spiced Pulled Pork Sliders",
+      "category": "Hot Snacks",
+      "price": 9.8,
+      "description": "Two miniature brioche sliders filled with slow-cooked pulled pork, smoky barbecue sauce and crunchy red cabbage slaw. Finished with pickled cucumber for a sharp contrast to the rich meat.",
+      "ingredients": [
+        "Pork shoulder",
+        "brioche buns",
+        "barbecue sauce",
+        "red cabbage",
+        "mayonnaise",
+        "pickled cucumber",
+        "smoked paprika"
+      ],
+      "allergens": "Wheat (gluten), eggs, milk, mustard.",
+      "pairing": "West Coast Horizon IPA"
+    },
+    {
+      "id": "snacks-14",
+      "name": "Mature Cheddar & Chilli Jam",
+      "category": "Cheese & Charcuterie",
+      "price": 7.4,
+      "description": "Thick slices of aged British Cheddar served with homemade-style sweet chilli jam and crisp seeded crackers. The cheese provides a sharp, savoury character, while the jam contributes gentle heat and sweetness.",
+      "ingredients": [
+        "Mature Cheddar",
+        "red chillies",
+        "red peppers",
+        "sugar",
+        "cider vinegar",
+        "wheat crackers",
+        "sesame seeds"
+      ],
+      "allergens": "Milk, wheat (gluten), sesame.",
+      "pairing": "Imperial Hop Reserve"
+    },
+    {
+      "id": "snacks-15",
+      "name": "Goat's Cheese & Herb Crackers",
+      "category": "Cheese & Charcuterie",
+      "price": 7.8,
+      "description": "Creamy soft goat's cheese served with delicate herb crackers, a drizzle of honey and fresh thyme. Light, slightly tangy and aromatic, with a combination of creamy and crisp textures.",
+      "ingredients": [
+        "Soft goat's cheese",
+        "wheat crackers",
+        "honey",
+        "thyme",
+        "olive oil",
+        "cracked black pepper"
+      ],
+      "allergens": "Milk, wheat (gluten).",
+      "pairing": "Brabant White"
+    },
+    {
+      "id": "snacks-16",
+      "name": "Ash-Coated Soft Cheese",
+      "category": "Artisan Cheese",
+      "price": 8.2,
+      "description": "A portion of creamy ash-coated goat's cheese with a delicate edible vegetable ash rind. Served with sourdough crostini and a small spoonful of pear chutney. The cheese has a fresh, tangy centre with a subtle earthy finish.",
+      "ingredients": [
+        "Ash-coated goat's cheese",
+        "sourdough bread",
+        "pear chutney",
+        "olive oil",
+        "fresh thyme"
+      ],
+      "allergens": "Milk, wheat (gluten). Chutney may contain sulphites.",
+      "pairing": "Golden Farmhouse Saison"
+    },
+    {
+      "id": "snacks-17",
+      "name": "Mature Gouda & Fruit Chutney",
+      "category": "Artisan Cheese",
+      "price": 7.9,
+      "description": "Aged Gouda cut into small tasting portions, accompanied by spiced pear chutney and crisp rye crackers. The cheese offers a firm texture, nutty depth and small crunchy crystals characteristic of longer maturation.",
+      "ingredients": [
+        "Aged Gouda",
+        "pear chutney",
+        "rye crackers",
+        "brown sugar",
+        "cinnamon",
+        "cider vinegar"
+      ],
+      "allergens": "Milk, rye (gluten). Chutney may contain sulphites.",
+      "pairing": "Abbey Amber Dubbel"
+    },
+    {
+      "id": "snacks-18",
+      "name": "Aged Comté & Walnut Bread",
+      "category": "Artisan Cheese",
+      "price": 9.2,
+      "description": "Thin wedges of mature French Comté served with lightly toasted walnut bread and a small portion of apple preserve. The cheese has a firm yet smooth texture, offering savoury, nutty and lightly sweet notes.",
+      "ingredients": [
+        "Aged Comté",
+        "wheat flour",
+        "walnuts",
+        "apple preserve",
+        "butter",
+        "sea salt"
+      ],
+      "allergens": "Milk, wheat (gluten), walnuts.",
+      "pairing": "Belgian Tripel Reserve"
+    },
+    {
+      "id": "snacks-19",
+      "name": "Blue Cheese & Fig Compote",
+      "category": "Artisan Cheese",
+      "price": 8.6,
+      "description": "A rich blue cheese selection served with slow-cooked fig compote and crisp sourdough crackers. The intense salty character of the cheese is balanced by the natural sweetness of ripe figs.",
+      "ingredients": [
+        "British blue cheese",
+        "dried figs",
+        "honey",
+        "lemon juice",
+        "sourdough crackers",
+        "thyme"
+      ],
+      "allergens": "Milk, wheat (gluten). Dried figs may contain sulphites.",
+      "pairing": "Dark Abbey Quadrupel"
+    },
+    {
+      "id": "snacks-20",
+      "name": "Bavarian Pretzel & Mustard Dip",
+      "category": "Light Bites",
+      "price": 6.4,
+      "description": "A freshly warmed Bavarian-style soft pretzel with a glossy golden-brown crust and coarse salt topping. Served with a traditional wholegrain mustard dip and a small portion of whipped salted butter.",
+      "ingredients": [
+        "Wheat flour",
+        "yeast",
+        "water",
+        "sea salt",
+        "wholegrain mustard",
+        "butter"
+      ],
+      "allergens": "Wheat (gluten), mustard, milk.",
+      "pairing": "Munich Helles"
+    },
+    {
+      "id": "snacks-21",
+      "name": "Mini Pork Schnitzel Bites",
+      "category": "Hot Snacks",
+      "price": 8.7,
+      "description": "Tender pieces of pork loin coated in crisp golden breadcrumbs and lightly fried. Served with fresh lemon wedges and a small portion of herb mayonnaise for dipping.",
+      "ingredients": [
+        "Pork loin",
+        "wheat breadcrumbs",
+        "eggs",
+        "wheat flour",
+        "lemon",
+        "mayonnaise",
+        "parsley"
+      ],
+      "allergens": "Wheat (gluten), eggs, mustard.",
+      "pairing": "Czech Premium Pale Lager"
+    },
+    {
+      "id": "snacks-22",
+      "name": "Smoked Cheese & Rye Crackers",
+      "category": "Cheese & Charcuterie",
+      "price": 7.5,
+      "description": "Slices of gently smoked semi-hard cheese served with crisp rye crackers, pickled red onions and a small portion of apple chutney. The subtle smokiness and savoury cheese flavours complement toasted malt characteristics.",
+      "ingredients": [
+        "Smoked cheese",
+        "rye crackers",
+        "red onions",
+        "cider vinegar",
+        "apples",
+        "brown sugar"
+      ],
+      "allergens": "Milk, rye (gluten). Chutney may contain sulphites.",
+      "pairing": "Vienna Lager"
+    },
+    {
+      "id": "snacks-23",
+      "name": "Roast Beef Crostini",
+      "category": "British Classics",
+      "price": 9.6,
+      "description": "Four toasted sourdough crostini topped with thin slices of medium-roasted British beef, horseradish cream and caramelised onions. Finished with fresh watercress and cracked black pepper.",
+      "ingredients": [
+        "Roast beef",
+        "sourdough bread",
+        "horseradish",
+        "crème fraîche",
+        "red onions",
+        "watercress",
+        "black pepper"
+      ],
+      "allergens": "Wheat (gluten), milk. Horseradish preparation may contain mustard.",
+      "pairing": "Munich Dunkel"
+    },
+    {
+      "id": "snacks-24",
+      "name": "Dark Chocolate Mousse",
+      "category": "Dessert",
+      "price": 6.9,
+      "description": "A small glass of smooth dark chocolate mousse made with rich chocolate and whipped cream, finished with fine chocolate shavings and a light cocoa dusting. Served chilled with a crisp chocolate biscuit.",
+      "ingredients": [
+        "Dark chocolate",
+        "double cream",
+        "eggs",
+        "caster sugar",
+        "cocoa powder",
+        "wheat biscuit",
+        "butter"
+      ],
+      "allergens": "Milk, eggs, wheat (gluten), soya. May contain nuts.",
+      "pairing": "Baltic Porter"
+    },
+    {
+      "id": "snacks-25",
+      "name": "Mushroom & Thyme Tartlets",
+      "category": "Vegetarian Bites",
+      "price": 7.8,
+      "description": "Three miniature puff pastry tartlets filled with sautéed chestnut mushrooms, caramelised shallots and fresh thyme. Finished with a light Parmesan cream and baked until golden.",
+      "ingredients": [
+        "Puff pastry",
+        "chestnut mushrooms",
+        "shallots",
+        "thyme",
+        "Parmesan",
+        "double cream",
+        "butter"
+      ],
+      "allergens": "Wheat (gluten), milk, eggs (if egg-washed).",
+      "pairing": "Hearthstone Brown Porter"
+    },
+    {
+      "id": "snacks-26",
+      "name": "Chocolate-Dipped Shortbread",
+      "category": "Dessert",
+      "price": 5.9,
+      "description": "Four traditional buttery shortbread fingers, partially dipped in smooth dark chocolate and finished with a fine dusting of cocoa. Crisp, crumbly and rich, with a gentle contrast between sweet biscuit and dark chocolate.",
+      "ingredients": [
+        "Wheat flour",
+        "unsalted butter",
+        "caster sugar",
+        "dark chocolate",
+        "cocoa powder",
+        "vanilla"
+      ],
+      "allergens": "Wheat (gluten), milk, soya. May contain nuts.",
+      "pairing": "Midnight Oatmeal Stout"
+    },
+    {
+      "id": "snacks-27",
+      "name": "Apple & Cheddar Tartlets",
+      "category": "Vegetarian Bites",
+      "price": 7.4,
+      "description": "Three golden puff pastry tartlets filled with thinly sliced British apples, mature Cheddar and caramelised onions. Finished with fresh thyme and a light glaze for a balance of sweet, sharp and savoury flavours.",
+      "ingredients": [
+        "Puff pastry",
+        "British apples",
+        "mature Cheddar",
+        "red onions",
+        "butter",
+        "thyme",
+        "egg"
+      ],
+      "allergens": "Wheat (gluten), milk, eggs.",
+      "pairing": "Orchard Blossom Medium Cider"
+    },
+    {
+      "id": "snacks-28",
+      "name": "Pork & Apple Mini Pies",
+      "category": "British Classics",
+      "price": 8.5,
+      "description": "Three individual savoury pies filled with slow-cooked pork shoulder, diced Bramley apples, caramelised onion and fresh sage. Baked in buttery shortcrust pastry and served warm with a small portion of apple chutney.",
+      "ingredients": [
+        "Pork shoulder",
+        "Bramley apples",
+        "wheat flour",
+        "butter",
+        "onions",
+        "sage",
+        "pork stock",
+        "egg"
+      ],
+      "allergens": "Wheat (gluten), milk, eggs. Chutney may contain sulphites.",
+      "pairing": "Farmhouse Orchard Reserve"
+    },
+    {
+      "id": "snacks-29",
+      "name": "Somerset Cheddar & Apple Chutney Crostini",
+      "category": "Cheese & Charcuterie",
+      "price": 7.6,
+      "description": "Four toasted sourdough crostini topped with mature Somerset Cheddar, homemade-style Bramley apple chutney and a small garnish of fresh thyme. The sharp, savoury cheese is complemented by the chutney's gentle sweetness and acidity, creating a traditional British flavour combination.",
+      "ingredients": [
+        "Mature Somerset Cheddar",
+        "sourdough bread",
+        "Bramley apples",
+        "red onions",
+        "cider vinegar",
+        "brown sugar",
+        "fresh thyme",
+        "olive oil"
+      ],
+      "allergens": "Milk, wheat (gluten). Chutney may contain sulphites.",
+      "pairing": "West Country Dry Reserve Cider"
+    },
+    {
+      "id": "snacks-30",
+      "name": "Honey-Glazed Sausage Bites",
+      "category": "Hot Snacks",
+      "price": 8.4,
+      "description": "Bite-sized British pork sausages roasted until golden and coated in a glossy honey and wholegrain mustard glaze. Served warm with a light sprinkle of fresh parsley and a small portion of caramelised onion relish. The savoury pork and sweet glaze create a balanced pairing with medium-dry ciders.",
+      "ingredients": [
+        "British pork sausages",
+        "honey",
+        "wholegrain mustard",
+        "red onions",
+        "butter",
+        "cider vinegar",
+        "fresh parsley"
+      ],
+      "allergens": "Mustard. Sausages may contain wheat (gluten) and sulphites, depending on the recipe.",
+      "pairing": "Herefordshire Golden Apple Cider"
+    },
+    {
+      "id": "snacks-31",
+      "name": "Blue Cheese & Pear Crostini",
+      "category": "Artisan Cheese",
+      "price": 8.2,
+      "description": "Four crisp baguette crostini topped with creamy British blue cheese, thin slices of ripe pear and a light drizzle of honey. Finished with crushed toasted walnuts and fresh thyme. The combination of salty cheese, delicate fruit sweetness and crunchy nuts provides a contrast of flavours and textures.",
+      "ingredients": [
+        "British blue cheese",
+        "fresh pears",
+        "baguette",
+        "honey",
+        "walnuts",
+        "fresh thyme",
+        "olive oil"
+      ],
+      "allergens": "Milk, wheat (gluten), walnuts.",
+      "pairing": "Perry Orchard Selection"
+    },
+    {
+      "id": "snacks-32",
+      "name": "Spiced Chicken & Roasted Pepper Bites",
+      "category": "Spiced Bites",
+      "price": 8.9,
+      "description": "Tender pieces of chicken breast marinated with smoked paprika, garlic and mild chilli, then grilled and served with a roasted red pepper relish. Finished with chopped coriander and a squeeze of fresh lime. The dish offers gentle warmth, smoky sweetness and a refreshing citrus finish.",
+      "ingredients": [
+        "Chicken breast",
+        "roasted red peppers",
+        "smoked paprika",
+        "garlic",
+        "mild chilli",
+        "lime juice",
+        "olive oil",
+        "coriander"
+      ],
+      "allergens": "No declarable major UK allergens in the standard recipe; cross-contact must be checked with the kitchen.",
+      "pairing": "Citrus Session IPA"
+    },
+    {
+      "id": "snacks-33",
+      "name": "Stilton & Walnut Crostini",
+      "category": "Artisan Cheese",
+      "price": 8.7,
+      "description": "Four lightly toasted sourdough crostini topped with creamy Stilton, crushed toasted walnuts and a small spoonful of caramelised red onion chutney. The distinctive salty character of the cheese is balanced by the sweetness of the chutney, while the walnuts add a rich, earthy crunch.",
+      "ingredients": [
+        "Stilton cheese",
+        "sourdough bread",
+        "walnuts",
+        "red onions",
+        "brown sugar",
+        "balsamic vinegar",
+        "butter"
+      ],
+      "allergens": "Milk, wheat (gluten), walnuts, sulphites.",
+      "pairing": "Cellar Selection Barleywine"
+    },
+    {
+      "id": "snacks-34",
+      "name": "Strawberry & Brie Tartlets",
+      "category": "Vegetarian Bites",
+      "price": 7.8,
+      "description": "Three delicate puff pastry tartlets filled with creamy Brie, fresh strawberries and a small amount of caramelised shallot. Baked until the pastry is golden and finished with a light balsamic glaze and fresh basil. The combination of soft cheese, ripe berries and gentle acidity creates a balanced seasonal snack.",
+      "ingredients": [
+        "Puff pastry",
+        "Brie",
+        "fresh strawberries",
+        "shallots",
+        "balsamic glaze",
+        "butter",
+        "fresh basil",
+        "egg"
+      ],
+      "allergens": "Wheat (gluten), milk, eggs, sulphites.",
+      "pairing": "Rosé Apple Cider"
+    },
+    {
+      "id": "snacks-35",
+      "name": "Sticky Date Pudding Bites",
+      "category": "Dessert",
+      "price": 6.9,
+      "description": "Three miniature sticky date sponge cakes served warm with a rich brown sugar toffee sauce and a small portion of lightly whipped vanilla cream. The soft sponge contains finely chopped dates, providing a deep caramel flavour and moist texture. Finished with a delicate sprinkle of sea salt to balance the sweetness.",
+      "ingredients": [
+        "Medjool dates",
+        "wheat flour",
+        "brown sugar",
+        "unsalted butter",
+        "eggs",
+        "double cream",
+        "vanilla extract",
+        "bicarbonate of soda",
+        "sea salt"
+      ],
+      "allergens": "Wheat (gluten), milk, eggs.",
+      "pairing": "Vintage Strong Ale Reserve"
+    }
+  ],
+  "guides": [
+    {
+      "id": "guides-1",
+      "name": "Unlocking Beer Aromas",
+      "category": "Aroma",
+      "difficulty": "Beginner",
+      "description": "Much of what we perceive as beer flavour begins with aroma. Malt, hops and fermentation create a wide range of scents, from fresh bread and citrus to coffee, tropical fruit and spice. Learning to identify these aromas individually makes it easier to recognise beer styles and understand their ingredients.",
+      "diagram": "THE THREE AROMA SOURCES\nMALT — Grain & Roasting\nBread, biscuit, caramel, chocolate, coffee and toasted nuts. These aromas are primarily influenced by the type and treatment of malt used during brewing.\nHOPS — Botanical Character\nCitrus, pine, flowers, herbs, tropical fruit and resin. Different hop varieties and brewing techniques create distinctive aromatic profiles.\nFERMENTATION — Yeast Character\nBanana, pear, clove, pepper and other fruity or spicy notes. These compounds develop during fermentation and are particularly noticeable in certain Belgian and wheat beers.",
+      "steps": [
+        {
+          "title": "Start without swirling",
+          "text": "Bring the glass towards your nose and take two gentle sniffs. Identify the most immediate aromas before disturbing the liquid."
+        },
+        {
+          "title": "Release additional aromas",
+          "text": "Rotate the glass gently to expose more liquid to the air. Smell again and notice whether new characteristics become apparent."
+        },
+        {
+          "title": "Identify the aroma family",
+          "text": "Decide whether the dominant impression is grainy, fruity, floral, herbal, roasted or spicy. Begin with broad categories rather than searching for an exact ingredient."
+        },
+        {
+          "title": "Describe the details",
+          "text": "Replace general terms with specific descriptions. Instead of writing \"fruity\", consider whether the aroma resembles orange peel, pineapple, pear or dried raisins."
+        },
+        {
+          "title": "Compare aroma intensity",
+          "text": "Consider whether the aroma is subtle, moderate or pronounced. A delicate lager and a heavily dry-hopped IPA may differ dramatically in intensity."
+        }
+      ],
+      "tips": [
+        "Compare a German Pilsner with an American IPA and identify which hop aromas appear in each.",
+        "Smell freshly cut citrus peel, coffee beans and toasted bread before tasting to build familiar aroma references.",
+        "Write down your first three aroma impressions before reading the beer's official tasting description."
+      ]
+    },
+    {
+      "id": "guides-2",
+      "name": "Understanding the Malt Spectrum",
+      "category": "Ingredients",
+      "difficulty": "Intermediate",
+      "description": "Malt provides the fermentable sugars needed to produce beer, but it also influences colour, aroma, flavour and body. Different malting and kilning processes create distinct sensory characteristics, from delicate cereal notes to rich chocolate and roasted coffee flavours.\nRecognising malt character helps explain why beers with similar alcohol strengths can taste completely different.",
+      "diagram": "MALT FLAVOUR SPECTRUM\nPALE MALT: Fresh grain, bread dough, crackers, light biscuit.\nVIENNA & MUNICH MALT: Bread crust, toast, lightly nutty flavours.\nCRYSTAL / CARAMEL MALT: Caramel, toffee, burnt sugar, dried fruit.\nROASTED MALT: Cocoa, coffee, dark chocolate, roasted grain.\nThe spectrum describes common flavour associations rather than fixed rules. Malt combinations, brewing methods and fermentation can alter the final result.",
+      "steps": [
+        {
+          "title": "Begin with a pale beer",
+          "text": "Taste a Helles or Golden Ale and identify its delicate grain, bread and biscuit characteristics."
+        },
+        {
+          "title": "Move towards amber styles",
+          "text": "Compare an Amber Ale or Vienna Lager. Look for stronger toasted bread, nutty and caramel-like notes."
+        },
+        {
+          "title": "Examine a dark beer",
+          "text": "Sample a Porter or Stout and identify roasted coffee, cocoa or dark chocolate characteristics."
+        },
+        {
+          "title": "Separate sweetness from roasting",
+          "text": "A dark beer may have strong roasted aromas but finish quite dry. Evaluate malt flavour and actual perceived sweetness separately."
+        }
+      ],
+      "tips": [
+        "Compare Munich Helles, Vienna Lager and Munich Dunkel to explore increasing malt depth.",
+        "Record whether each beer reminds you of fresh bread, toasted bread or roasted grain.",
+        "Remember that a darker beer is not necessarily sweeter, stronger or heavier."
+      ]
+    },
+    {
+      "id": "guides-3",
+      "name": "Reading Hop Character",
+      "category": "Hops",
+      "difficulty": "Intermediate",
+      "description": "Hops contribute bitterness, aroma and flavour to beer. Their characteristics vary significantly depending on the variety, growing conditions and stage at which they are added during brewing.\nTraditional European hops often produce herbal, floral and spicy impressions, while many modern varieties are associated with citrus, tropical fruit and resinous aromas. Learning to recognise these differences is particularly useful when comparing pale ales and IPAs.",
+      "diagram": "HOP AROMA FAMILIES\nFLORAL: Wildflowers, lavender, blossom.\nHERBAL: Fresh grass, herbs, green tea.\nCITRUS: Grapefruit, lemon zest, orange peel.\nTROPICAL: Mango, pineapple, passion fruit.\nRESINOUS: Pine needles, resin, woody notes.",
+      "steps": [
+        {
+          "title": "Identify the dominant aroma",
+          "text": "Smell the beer before tasting and decide which aroma family is most noticeable."
+        },
+        {
+          "title": "Evaluate hop flavour",
+          "text": "Take a small sample and observe whether the aroma characteristics are also present on the palate."
+        },
+        {
+          "title": "Measure perceived bitterness",
+          "text": "Consider how strongly bitterness develops and whether it feels soft, moderate or assertive."
+        },
+        {
+          "title": "Observe the finish",
+          "text": "Notice whether hop bitterness disappears quickly or continues after the beer has left your mouth."
+        },
+        {
+          "title": "Compare hop expression",
+          "text": "Taste a traditional English ale alongside a modern American IPA. Note the differences in aroma, flavour intensity and bitterness."
+        }
+      ],
+      "tips": [
+        "Compare English Garden Golden Ale with West Coast Horizon IPA.",
+        "Look for citrus and tropical aromas in dry-hopped beers without assuming they must be highly bitter."
+      ]
+    },
+    {
+      "id": "guides-4",
+      "name": "Bitterness, Sweetness & Dryness",
+      "category": "Palate",
+      "difficulty": "Intermediate",
+      "description": "Bitterness, sweetness and dryness are related but distinct sensory characteristics. A beer may be highly bitter while retaining noticeable malt sweetness, or it may finish extremely dry with relatively little bitterness.\nUnderstanding these differences makes it easier to describe beer accurately and recognise how the balance between malt, hops and fermentation influences the drinking experience.",
+      "diagram": "THE PALATE BALANCE\nBITTERNESS: Commonly associated with hop compounds. Perceived as a bitter taste that may become more noticeable during the finish.\nSWEETNESS: The sensation of residual sweetness, often influenced by the remaining sugars and the beer's overall flavour balance.\nDRYNESS: A finish with little lingering sweetness. Dry beers can be light or full-flavoured and do not need to be highly bitter.",
+      "steps": [
+        {
+          "title": "Identify initial sweetness",
+          "text": "Take a small sip and notice whether the first impression is sweet, neutral or distinctly bitter."
+        },
+        {
+          "title": "Evaluate bitterness",
+          "text": "Focus on the bitterness during the middle and end of the tasting. Consider both its intensity and duration."
+        },
+        {
+          "title": "Examine the finish",
+          "text": "After the flavour settles, decide whether residual sweetness remains or the beer finishes clean and dry."
+        },
+        {
+          "title": "Record each characteristic separately",
+          "text": "Give bitterness, sweetness and perceived dryness their own descriptions rather than combining them into one overall judgment."
+        }
+      ],
+      "tips": [
+        "Compare a Belgian Saison with an English Brown Ale to observe differences in dryness and malt sweetness.",
+        "Compare a West Coast IPA with a New England IPA of similar strength to examine bitterness.",
+        "Avoid describing every dry beer as bitter or every malty beer as sweet."
+      ]
+    },
+    {
+      "id": "guides-5",
+      "name": "Evaluating Body & Mouthfeel",
+      "category": "Texture",
+      "difficulty": "Beginner",
+      "description": "Beer tasting involves more than aroma and flavour. The physical sensation of beer in the mouth, known as mouthfeel, provides important information about its body, carbonation, texture and overall character.\nA light lager may feel crisp and delicate, while an oatmeal stout can appear smooth, creamy and substantial. Understanding these sensations helps explain why two beers with similar flavour characteristics can create very different experiences.",
+      "diagram": "MOUTHFEEL CHARACTERISTICS\nBODY: Light → Medium → Full\nCARBONATION: Soft → Moderate → Lively\nTEXTURE: Crisp → Smooth → Creamy\nFINISH: Clean → Coating → Drying\nThese characteristics are evaluated independently. A full-bodied beer may still have high carbonation, while a light beer can feel soft and smooth.",
+      "steps": [
+        {
+          "title": "Take a small sip",
+          "text": "Allow the beer to move naturally across your mouth. Focus on the physical sensation rather than identifying flavours immediately."
+        },
+        {
+          "title": "Assess the body",
+          "text": "Consider whether the beer feels light and delicate, moderately substantial or rich and full."
+        },
+        {
+          "title": "Observe carbonation",
+          "text": "Notice the sensation created by carbon dioxide. Is it gentle, prickling or particularly lively?"
+        },
+        {
+          "title": "Identify the texture",
+          "text": "Look for sensations such as creaminess, smoothness, crispness or astringency."
+        },
+        {
+          "title": "Evaluate the remaining sensation",
+          "text": "After the sample, consider whether your mouth feels refreshed, lightly coated or noticeably dry."
+        }
+      ],
+      "tips": [
+        "Compare Munich Helles with Yorkshire Velvet Oat Stout to recognise differences in body and texture.",
+        "Notice how carbonation affects the perceived crispness of a beer."
+      ]
+    },
+    {
+      "id": "guides-6",
+      "name": "The Temperature Reveal",
+      "category": "Serving",
+      "difficulty": "Intermediate",
+      "description": "Serving temperature has a considerable influence on how beer smells and tastes. Very cold temperatures can reduce the perception of delicate aromas, while warmer temperatures may make malt richness, fermentation character and alcohol more apparent.\nDifferent beer styles benefit from different serving temperatures. Crisp lagers are generally served cooler than rich, strong ales, but no single temperature is ideal for every beer.",
+      "diagram": "TEMPERATURE GUIDE\n4–7°C — Crisp Lagers\nPilsners, Helles and other light, refreshing lagers.\n7–10°C — Pale Ales & Wheat Beers\nGolden Ales, Pale Ales, IPAs and many wheat beer styles.\n10–12°C — Malt-Forward & Dark Ales\nTraditional bitters, Porters, Brown Ales and many Stouts.\n12–14°C — Strong & Complex Beers\nBarleywines, Wee Heavy and some Imperial Stouts.\nThese are general tasting ranges rather than universal serving requirements.",
+      "steps": [
+        {
+          "title": "Select a suitable beer",
+          "text": "Choose a malt-forward ale, porter or another beer with sufficient complexity to reveal changes in aroma."
+        },
+        {
+          "title": "Begin slightly cooler",
+          "text": "Serve the beer near the lower end of its recommended temperature range."
+        },
+        {
+          "title": "Record the first impression",
+          "text": "Identify the dominant aromas, flavours and mouthfeel while the beer is cool."
+        },
+        {
+          "title": "Allow the beer to warm naturally",
+          "text": "Leave a small amount in the glass for several minutes, then smell and taste again."
+        },
+        {
+          "title": "Compare your observations",
+          "text": "Notice whether additional caramel, fruit, spice, roasted malt or alcohol characteristics become apparent."
+        }
+      ],
+      "tips": [
+        "Sample Dockside London Porter at approximately 10°C, then reassess it as it approaches 12°C.",
+        "Avoid serving every beer at the same temperature.",
+        "Use a clean glass at room temperature rather than an excessively chilled or frozen glass."
+      ]
+    },
+    {
+      "id": "guides-7",
+      "name": "Understanding the Finish",
+      "category": "Aftertaste",
+      "difficulty": "Beginner",
+      "description": "A beer's finish describes the flavours and sensations that remain after the liquid has left the mouth. Some beers finish quickly and cleanly, while others leave lingering bitterness, roasted malt, fruit or warming sensations.\nThe finish can reveal characteristics that were less noticeable during the initial taste, making it an important part of a complete beer evaluation.",
+      "diagram": "FINISH CHARACTERISTICS\nCLEAN: Flavours disappear relatively quickly, leaving little residual sweetness or bitterness.\nBITTER: Hop or roasted-malt bitterness remains noticeable.\nMALTY: Biscuit, caramel or toasted grain characteristics linger.\nROASTED: Coffee, cocoa or dark grain flavours remain.\nWARMING: A noticeable warming sensation, often associated with stronger beers.",
+      "steps": [
+        {
+          "title": "Take one measured sip",
+          "text": "Focus on the beer's initial flavour, then allow the sample to leave your mouth."
+        },
+        {
+          "title": "Pause before another sip",
+          "text": "Notice which flavours remain and whether they become stronger or gradually disappear."
+        },
+        {
+          "title": "Describe the finish",
+          "text": "Record its dominant flavour, approximate duration and whether it feels clean, dry, bitter, sweet or warming."
+        }
+      ],
+      "tips": [
+        "Compare the clean finish of German Pilsner with the long hop bitterness of West Coast Horizon IPA.",
+        "Record the finish separately from the beer's initial flavour."
+      ]
+    },
+    {
+      "id": "guides-8",
+      "name": "Recognising Fermentation Aromas",
+      "category": "Fermentation",
+      "difficulty": "Advanced",
+      "description": "Yeast plays a major role in developing beer aroma and flavour. During fermentation, different yeast strains produce compounds that can create fruity, spicy or other distinctive sensory characteristics.\nThese fermentation-derived aromas are particularly prominent in Belgian ales and German wheat beers. Recognising them helps distinguish the influence of yeast from the flavours contributed by malt, hops or added ingredients.",
+      "diagram": "FERMENTATION AROMA GUIDE\nESTERS — Fruity Aromas\nBanana, pear, red apple and various other fruit-like impressions.\nPHENOLS — Spicy Aromas\nClove, white pepper and other spice-like characteristics associated with particular yeast strains.\nCLEAN FERMENTATION\nRelatively restrained fermentation aromas, allowing malt and hop character to remain prominent.",
+      "steps": [
+        {
+          "title": "Begin with a clean lager",
+          "text": "Sample a well-made Helles or Pilsner and observe its relatively restrained fermentation aroma."
+        },
+        {
+          "title": "Move to a German wheat beer",
+          "text": "Identify characteristic banana-like esters and clove-like phenols."
+        },
+        {
+          "title": "Examine a Belgian ale",
+          "text": "Taste a Saison or Tripel and look for fruity, peppery or spicy fermentation characteristics."
+        },
+        {
+          "title": "Separate yeast from ingredients",
+          "text": "Consider whether a fruit-like aroma could come from fermentation rather than the addition of actual fruit."
+        },
+        {
+          "title": "Compare aroma and flavour",
+          "text": "Determine whether the fermentation characteristics are noticeable only in the aroma or also appear on the palate."
+        }
+      ],
+      "tips": [
+        "Compare a German Hefeweizen with a Belgian Saison and identify their different fermentation signatures.",
+        "Look for peppery notes in Golden Farmhouse Saison and fruity-spicy complexity in Belgian Tripel Reserve.",
+        "Remember that fruit-like aromas do not necessarily indicate added fruit ingredients."
+      ]
+    },
+    {
+      "id": "guides-9",
+      "name": "The Side-by-Side Comparison",
+      "category": "Comparison",
+      "difficulty": "Beginner",
+      "description": "Tasting two beers side by side makes subtle differences easier to recognise. Instead of relying on memory, you can compare their appearance, aroma, flavour and mouthfeel under similar conditions.\nThis technique is particularly useful when exploring closely related styles, evaluating different hop profiles or learning how changes in ingredients affect the final beer.",
+      "diagram": "COMPARISON METHOD\nBEER A ↔ BEER B\nCompare the same five characteristics:\nAppearance: Colour, clarity, foam.\nAroma: Dominant notes and intensity.\nFlavour: Malt, hops, fermentation character.\nMouthfeel: Body, carbonation, texture.\nFinish: Lingering flavours and sensations.",
+      "steps": [
+        {
+          "title": "Choose a meaningful comparison",
+          "text": "Select two beers with a clear relationship, such as two pale ales or two lagers."
+        },
+        {
+          "title": "Use matching glasses",
+          "text": "Pour similar quantities into clean, identical glasses at appropriate and reasonably comparable serving temperatures."
+        },
+        {
+          "title": "Compare appearance first",
+          "text": "Place the glasses side by side and examine colour, clarity and foam."
+        },
+        {
+          "title": "Alternate aroma evaluation",
+          "text": "Smell each beer briefly, allowing short pauses between samples to reduce sensory adaptation."
+        },
+        {
+          "title": "Compare flavour and mouthfeel",
+          "text": "Take small samples and note which characteristics are more pronounced in each beer."
+        },
+        {
+          "title": "Summarise the main differences",
+          "text": "Write a short conclusion highlighting the most meaningful contrasts rather than attempting to describe every detail."
+        }
+      ],
+      "tips": [
+        "Compare Copper Lane Best Bitter and Thames Reach Pale Ale to explore differences in malt and hop balance.",
+        "Use the Taste Comparison feature to record the characteristics of two or three selected beers."
+      ]
+    },
+    {
+      "id": "guides-10",
+      "name": "The Three Principles of Beer Pairing",
+      "category": "Food Pairing",
+      "difficulty": "Intermediate",
+      "description": "Successful beer and food pairings depend on more than simply choosing flavours that taste good individually. The relationship between intensity, texture, sweetness, acidity, bitterness and carbonation can significantly influence the combined experience.\nThree useful approaches are complementing, contrasting and cutting through flavours. Understanding these principles makes it easier to explain why a particular beer works well with a certain dish.",
+      "diagram": "THE PAIRING TRIANGLE\nCOMPLEMENT — Reinforce Similar Flavours\nChoose a beer and dish with matching characteristics.\nExample: Oatmeal Stout with Dark Chocolate Truffles. Roasted cocoa notes in the beer echo those in the chocolate.\nCONTRAST — Balance Opposing Characteristics\nCombine flavours that create an interesting difference.\nExample: A moderately sweet Belgian Dubbel with salty mature cheese.\nCUT — Refresh the Palate\nUse carbonation, acidity or bitterness to balance rich or fatty food.\nExample: A crisp Pilsner with golden fish goujons.",
+      "steps": [
+        {
+          "title": "Identify the dominant food characteristic",
+          "text": "Decide whether the dish is primarily rich, salty, sweet, acidic, spicy or roasted."
+        },
+        {
+          "title": "Choose the pairing approach",
+          "text": "Select complement, contrast or cut based on the desired relationship between the beer and food."
+        },
+        {
+          "title": "Match flavour intensity",
+          "text": "Avoid allowing an extremely powerful beer to overwhelm a delicate dish, or vice versa."
+        },
+        {
+          "title": "Taste the combination",
+          "text": "Evaluate the beer alone, the food alone and then the two together. Observe whether flavours become stronger, softer or more balanced."
+        },
+        {
+          "title": "Record the result",
+          "text": "Describe which characteristics worked together and whether the pairing improved the overall experience."
+        }
+      ],
+      "tips": [
+        "Pair Yorkshire Velvet Oat Stout with Dark Chocolate Truffles to explore complementary cocoa flavours.",
+        "Try Bohemian Meadow Pilsner with Mini Fish Goujons to examine how carbonation and bitterness balance fried food.",
+        "Compare two different cheeses with the same beer to observe how salt and fat affect flavour perception.",
+        "Avoid assuming that stronger beer always creates a better pairing."
+      ]
+    },
+    {
+      "id": "guides-11",
+      "name": "The Blind Sensory Grid",
+      "category": "Sensory Analysis",
+      "difficulty": "Advanced",
+      "description": "Blind tasting removes labels, brand expectations and style descriptions from the evaluation process. Without these clues, tasters must rely on observable characteristics to form their conclusions.\nA structured sensory grid helps organise impressions and makes it easier to distinguish genuine observations from assumptions about a beer's identity.",
+      "diagram": "THE SENSORY GRID\nAPPEARANCE\nColour, clarity, foam.\nAROMA\nMalt, hops, fermentation, intensity.\nFLAVOUR\nSweetness, bitterness, acidity, balance.\nMOUTHFEEL\nBody, carbonation, texture, finish.\nAfter completing these observations, the taster can suggest a possible beer style without relying on packaging or branding.",
+      "steps": [
+        {
+          "title": "Prepare numbered samples",
+          "text": "Ask the host to serve two or three beers in identical glasses, using sample numbers instead of product names."
+        },
+        {
+          "title": "Record appearance",
+          "text": "Describe each beer's colour, clarity and foam before smelling or tasting."
+        },
+        {
+          "title": "Evaluate aroma independently",
+          "text": "Write down the most noticeable malt, hop and fermentation characteristics."
+        },
+        {
+          "title": "Examine flavour and mouthfeel",
+          "text": "Record perceived sweetness, bitterness, body, carbonation and finish."
+        },
+        {
+          "title": "Suggest possible styles",
+          "text": "Use the combined observations to identify one or two likely beer styles for each sample."
+        },
+        {
+          "title": "Reveal and review",
+          "text": "Compare the actual styles with your predictions. Focus on which sensory clues were useful and which were misleading."
+        }
+      ],
+      "tips": [
+        "Compare a London Porter with an Irish Dry Stout without knowing which glass contains each beer.",
+        "Record your observations before the reveal rather than changing them after learning the beer's identity."
+      ]
+    },
+    {
+      "id": "guides-12",
+      "name": "Recognising Freshness & Off-Aromas",
+      "category": "Beer Quality",
+      "difficulty": "Advanced",
+      "description": "Beer changes throughout storage and service. Exposure to oxygen, light, heat and poor handling can alter its aroma and flavour, sometimes creating characteristics that were not intended by the brewer.\nLearning to distinguish normal style characteristics from potential quality problems is an important part of sensory evaluation. However, an unusual aroma is not automatically a defect; its significance depends on the beer style and intended profile.",
+      "diagram": "COMMON QUALITY INDICATORS\nPAPER OR CARDBOARD\nMay indicate oxidation, particularly in beers intended to be consumed fresh.\nSKUNK-LIKE AROMA\nCan develop when certain hop compounds are exposed to light.\nBUTTERY CHARACTER\nMay indicate diacetyl. Small amounts can be acceptable in certain traditional styles, but pronounced levels may be undesirable.\nCOOKED VEGETABLE\nAn aroma sometimes associated with dimethyl sulphide (DMS), which can be problematic when excessive.",
+      "steps": [
+        {
+          "title": "Establish the expected profile",
+          "text": "Consider the beer style and its normal malt, hop and fermentation characteristics."
+        },
+        {
+          "title": "Examine aroma carefully",
+          "text": "Identify any notes that appear unusual or inconsistent with the expected style."
+        },
+        {
+          "title": "Confirm through flavour",
+          "text": "If appropriate for a professionally served sample, evaluate whether the unusual aroma is also present on the palate. Do not taste beer suspected of contamination or unsafe storage."
+        },
+        {
+          "title": "Consider possible causes",
+          "text": "Think about how freshness, storage, light exposure or serving conditions might influence the beer."
+        },
+        {
+          "title": "Avoid premature conclusions",
+          "text": "Record the observation and ask the tasting host for clarification rather than assuming every unexpected aroma represents poor quality."
+        }
+      ],
+      "tips": [
+        "Compare the aroma of a fresh, hop-forward IPA with an appropriately stored older sample during a supervised sensory workshop.",
+        "Learn to recognise common off-aromas using professionally prepared aroma-reference materials.",
+        "Remember that some fruity, spicy or buttery characteristics can be appropriate in particular beer styles."
+      ]
+    },
+    {
+      "id": "guides-13",
+      "name": "The Science of the Perfect Pour",
+      "category": "Serving Techniques",
+      "difficulty": "Beginner",
+      "description": "The way beer is poured can influence foam formation, carbonation and the release of aroma. A suitable pour helps present the beer as intended while allowing its appearance and aroma to be evaluated properly.\nDifferent styles require different serving approaches. A highly carbonated wheat beer behaves differently from a traditionally conditioned cask ale, making pouring technique an important part of the tasting experience.",
+      "diagram": "POURING STYLES\nLAGER & PALE ALE\nBegin with the glass tilted, then gradually straighten it to develop an appropriate head.\nWHEAT BEER\nPour steadily and allow space for the naturally generous foam.\nCASK ALE\nUse the appropriate hand-pull serving technique, with head formation influenced by conditioning and local preference.\nSTRONG BOTTLE-CONDITIONED ALE\nPour carefully and decide whether to leave the yeast sediment behind or include it, depending on the style and intended presentation.",
+      "steps": [
+        {
+          "title": "Choose clean glassware",
+          "text": "Use a thoroughly cleaned, rinsed glass free from detergent residue, grease and lipstick marks."
+        },
+        {
+          "title": "Begin at an angle",
+          "text": "Hold the glass at approximately 45 degrees and direct the liquid gently along the inside wall."
+        },
+        {
+          "title": "Straighten gradually",
+          "text": "As the glass fills, bring it upright and allow an appropriate foam head to form."
+        },
+        {
+          "title": "Examine the result",
+          "text": "Check the head's texture, bubble size and stability, remembering that different beer styles have different foam characteristics."
+        }
+      ],
+      "tips": [
+        "Compare how a Pilsner and Hefeweizen behave when poured into their appropriate glasses.",
+        "Observe whether a clean glass produces an even head without unusual patches of large bubbles.",
+        "Avoid shaking or excessively agitating bottle-conditioned beers before serving."
+      ]
+    },
+    {
+      "id": "guides-14",
+      "name": "Exploring Cider Sweetness & Tannins",
+      "category": "Cider Tasting",
+      "difficulty": "Intermediate",
+      "description": "Cider tasting involves several characteristics also found in beer evaluation, but apple and pear varieties introduce their own distinctive sensory qualities.\nSweetness, acidity and tannin play particularly important roles in defining cider's structure. Learning to evaluate them separately helps explain the differences between fresh, fruit-forward sparkling ciders and complex traditional farmhouse styles.",
+      "diagram": "THE CIDER BALANCE\nSWEETNESS\nDry → Medium-Dry → Medium → Sweet\nDescribes perceived residual sweetness.\nACIDITY\nSoft → Balanced → Sharp\nCreates freshness and influences how crisp the cider feels.\nTANNIN\nLow → Moderate → High\nContributes drying, sometimes slightly bitter sensations, particularly in traditional cider-apple varieties.\nCARBONATION\nStill → Lightly Sparkling → Sparkling\nAffects texture and the perception of freshness.",
+      "steps": [
+        {
+          "title": "Examine appearance",
+          "text": "Observe colour, clarity and carbonation. Traditional cider may range from pale straw to deep amber, and can be clear or naturally hazy."
+        },
+        {
+          "title": "Identify orchard aromas",
+          "text": "Look for fresh apple, baked apple, pear, floral notes or more complex mature fruit characteristics."
+        },
+        {
+          "title": "Evaluate sweetness and acidity",
+          "text": "Take a small sample and identify whether sweetness or sharpness dominates the initial impression."
+        },
+        {
+          "title": "Assess tannin",
+          "text": "Notice whether the cider leaves a drying or slightly puckering sensation in the mouth."
+        },
+        {
+          "title": "Compare the finish",
+          "text": "Determine whether the cider finishes crisp, fruit-forward, tannic or gently sweet."
+        }
+      ],
+      "tips": [
+        "Compare West Country Dry Reserve with Orchard Blossom Medium Cider to recognise differences in sweetness and tannin.",
+        "Observe how a mature Cheddar pairing changes the perception of acidity and dryness.",
+        "Compare a still farmhouse cider with a sparkling cider to understand the influence of carbonation."
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "services-1",
+      "name": "Private Beer Tasting",
+      "category": "PRIVATE",
+      "description": "Enjoy an exclusive guided beer tasting in a reserved area, with a selection of British and international ales tailored to your group's preferences. A dedicated tasting host introduces each beer, explains its brewing style and guides guests through the key aromas and flavours. Ideal for small gatherings, private celebrations or an evening with friends.",
+      "guests": "4–16 guests",
+      "duration": "1.5–2.5 hours",
+      "price": "From £240",
+      "included": [
+        "Reserved private or semi-private tasting area",
+        "Dedicated beer tasting host",
+        "Guided tasting of four or five selected beers",
+        "Introduction to beer styles and flavour characteristics",
+        "Individual tasting notes and palate cleansers",
+        "Optional cheese and charcuterie platters"
+      ],
+      "options": [
+        {
+          "name": "Classic Beer Discovery",
+          "price": 240,
+          "detail": "Up to 6 guests · 1.5 hours Four carefully selected beers with guided introductions and tasting notes."
+        },
+        {
+          "name": "Premium Beer Selection",
+          "price": 420,
+          "detail": "Up to 10 guests · 2 hours Five premium beers, an extended guided tasting and savoury accompaniments."
+        },
+        {
+          "name": "Exclusive Private Experience",
+          "price": 720,
+          "detail": "Up to 16 guests · 2.5 hours Private hosted session with six selected beers, food pairings and personalised tasting arrangements."
+        }
+      ]
+    },
+    {
+      "id": "services-2",
+      "name": "Cider Discovery Experience",
+      "category": "CIDER",
+      "description": "Explore the diversity of British cider with a hosted tasting featuring traditional farmhouse varieties, modern sparkling ciders and selected perries. Discover how apple varieties, fermentation and regional production methods influence sweetness, acidity and tannins. Suitable for guests looking for an alternative to conventional beer tastings.",
+      "guests": "6–20 guests",
+      "duration": "1.5–2 hours",
+      "price": "From £210",
+      "included": [
+        "Guided tasting with a cider specialist",
+        "Selection of four or five British ciders and perries",
+        "Introduction to cider-making regions and apple varieties",
+        "Sensory comparison of sweetness, acidity and tannins",
+        "Tasting notes and water for palate cleansing"
+      ],
+      "options": [
+        {
+          "name": "Orchard Introduction",
+          "price": 210,
+          "detail": "Up to 6 guests · 1.5 hours Four contrasting cider styles with a guided introduction to traditional British cider production."
+        },
+        {
+          "name": "West Country Selection",
+          "price": 390,
+          "detail": "Up to 12 guests · 2 hours Five regional ciders, including still and sparkling examples, accompanied by savoury crackers."
+        },
+        {
+          "name": "Cider & Cheese Experience",
+          "price": 640,
+          "detail": "Up to 20 guests · 2 hours Five ciders paired with British artisan cheeses, including explanations of each combination."
+        }
+      ]
+    },
+    {
+      "id": "services-3",
+      "name": "Beer & Food Pairing Experience",
+      "category": "GASTRONOMY",
+      "description": "Discover how carefully selected beers can complement a variety of dishes in a structured tasting experience. Each course is introduced alongside a matching beer, with explanations of how malt sweetness, hop bitterness, carbonation and roasted flavours interact with different ingredients. Designed for guests who enjoy exploring the connection between food and drink.",
+      "guests": "2–16 guests",
+      "duration": "2–3 hours",
+      "price": "From £140",
+      "included": [
+        "Reserved seating in a suitable dining area",
+        "Four or five tasting-sized food courses",
+        "Matching beer samples for each course",
+        "Guided explanations of flavour combinations",
+        "Printed or digital food pairing notes",
+        "Dietary requirements reviewed before the session",
+        "Water and palate cleansers between selected courses"
+      ],
+      "options": [
+        {
+          "name": "Pairing for Two",
+          "price": 140,
+          "detail": "2 guests · 2 hours Four tasting courses with four matching beer samples and guided pairing explanations."
+        },
+        {
+          "name": "Gourmet Tasting Table",
+          "price": 420,
+          "detail": "Up to 6 guests · 2.5 hours Five curated dishes, five beer pairings and a dedicated tasting host."
+        },
+        {
+          "name": "Private Gastronomy Evening",
+          "price": 1080,
+          "detail": "Up to 16 guests · 3 hours A privately hosted dining experience with five courses, premium beer selections and coordinated table service."
+        }
+      ]
+    },
+    {
+      "id": "services-4",
+      "name": "Expert-Led Beer Masterclass",
+      "category": "EDUCATIONAL",
+      "description": "Take a closer look at the craft of brewing with an in-depth tasting led by an experienced beer specialist. Explore the influence of malt, hops, yeast and fermentation on different styles while developing practical sensory evaluation skills. The session combines expert explanations, comparative tasting exercises and opportunities to ask detailed questions.",
+      "guests": "4–12 guests",
+      "duration": "2–3 hours",
+      "price": "From £320",
+      "included": [
+        "Dedicated beer specialist",
+        "Five or six representative beer styles",
+        "Structured sensory evaluation exercises",
+        "Guided comparison of malt, hop and yeast characteristics",
+        "Beer style reference materials",
+        "Individual tasting sheets",
+        "Questions and discussion with the host"
+      ],
+      "options": [
+        {
+          "name": "Beer Fundamentals",
+          "price": 320,
+          "detail": "Up to 6 guests · 2 hours Five beer styles with guided sensory exercises and an introduction to brewing ingredients."
+        },
+        {
+          "name": "Advanced Flavour Workshop",
+          "price": 540,
+          "detail": "Up to 8 guests · 2.5 hours Six selected beers with more detailed comparisons of bitterness, aroma, fermentation and mouthfeel."
+        },
+        {
+          "name": "Complete Beer Masterclass",
+          "price": 900,
+          "detail": "Up to 12 guests · 3 hours An extended educational session with six premium samples, aroma-reference exercises and guided technical discussions."
+        }
+      ]
+    },
+    {
+      "id": "services-5",
+      "name": "Celebration Tasting Packages",
+      "category": "CELEBRATIONS",
+      "description": "Mark a birthday, anniversary or special occasion with a privately arranged tasting experience. Guests can enjoy a selection of beers or ciders in a relaxed setting, accompanied by sharing platters and a dedicated host. Each package can be adapted to the size of the group, with additional food and suitable room arrangements available on request.",
+      "guests": "6–30 guests",
+      "duration": "2–3 hours",
+      "price": "From £360",
+      "included": [
+        "Reserved group seating or private area",
+        "Hosted tasting of four selected beers or ciders",
+        "Group tasting introduction",
+        "Sharing snacks and savoury accompaniments",
+        "Advance coordination of the celebration arrangements"
+      ],
+      "options": [
+        {
+          "name": "Small Celebration",
+          "price": 360,
+          "detail": "Up to 8 guests · 2 hours Four beer or cider samples per guest, savoury snacks and a hosted tasting."
+        },
+        {
+          "name": "Celebration Gathering",
+          "price": 780,
+          "detail": "Up to 18 guests · 2.5 hours Five tasting samples per guest, shared food platters and a reserved group area."
+        },
+        {
+          "name": "Exclusive Celebration",
+          "price": 1350,
+          "detail": "Up to 30 guests · 3 hours A privately arranged tasting with a dedicated host, expanded beer or cider selection and coordinated food service."
+        }
+      ]
+    },
+    {
+      "id": "services-6",
+      "name": "Blind Tasting Challenge",
+      "category": "INTERACTIVE",
+      "description": "Put your senses to the test with a blind tasting experience designed around aroma, appearance, bitterness and flavour recognition. Participants receive numbered beer samples without seeing their labels and attempt to identify different styles using structured tasting cards. The host reveals each beer and explains the sensory clues behind its identity. Suitable for small groups, social gatherings and team activities.",
+      "guests": "6–24 guests",
+      "duration": "1.5–2.5 hours",
+      "price": "From £270",
+      "included": [
+        "Hosted blind tasting experience",
+        "Four to six unidentified beer samples",
+        "Numbered glasses and tasting materials",
+        "Sensory identification cards",
+        "Guided beer style reveals",
+        "Group discussion and answer explanations",
+        "Light palate-cleansing snacks",
+        "Optional group scoring and friendly competition"
+      ],
+      "options": [
+        {
+          "name": "The Mystery Flight",
+          "price": 270,
+          "detail": "Up to 6 guests · 1.5 hours Four concealed beer samples with guided reveals and individual tasting cards."
+        },
+        {
+          "name": "Sensory Challenge",
+          "price": 480,
+          "detail": "Up to 12 guests · 2 hours Five blind tasting samples, aroma identification exercises and group scoring."
+        },
+        {
+          "name": "Team Tasting Competition",
+          "price": 840,
+          "detail": "Up to 24 guests · 2.5 hours Six blind beer samples, structured team rounds, a dedicated host and a final results presentation."
+        }
+      ]
+    },
+    {
+      "id": "services-7",
+      "name": "Seasonal Tasting Experiences",
+      "category": "SEASONAL",
+      "description": "Discover a rotating selection of beers and ciders chosen to reflect the character of each season. From refreshing golden ales and crisp orchard ciders in warmer months to rich porters, winter ales and spiced food pairings during colder evenings, each session explores seasonal flavours through guided tasting and carefully selected accompaniments.",
+      "guests": "4–20 guests",
+      "duration": "1.5–2.5 hours",
+      "price": "From £220",
+      "included": [
+        "Guided tasting featuring seasonal beer or cider selections",
+        "Four or five tasting samples",
+        "Introduction to seasonal brewing styles",
+        "Matching seasonal snacks or small dishes",
+        "Individual tasting notes",
+        "Reserved seating for the group"
+      ],
+      "options": [
+        {
+          "name": "Seasonal Discovery",
+          "price": 220,
+          "detail": "Up to 4 guests · 1.5 hours Four seasonal drinks with guided tasting notes and light savoury snacks."
+        },
+        {
+          "name": "Seasonal Pairing Table",
+          "price": 480,
+          "detail": "Up to 10 guests · 2 hours Five carefully chosen beers or ciders accompanied by matching seasonal food."
+        },
+        {
+          "name": "Private Seasonal Showcase",
+          "price": 920,
+          "detail": "Up to 20 guests · 2.5 hours A hosted seasonal tasting with a reserved area, five selected drinks and an expanded sharing-food menu."
+        }
+      ]
+    }
+  ],
+  "beers": [
+    {
+      "id": "beers-1",
+      "name": "Thames Reach Pale Ale",
+      "brewery": "Riverside Brewing Co. · Kent",
+      "style": "English Pale Ale",
+      "origin": "England",
+      "price": "⅓ pint £5.80",
+      "abv": 4.6,
+      "ibu": 38.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 5.0,
+        "Sweetness": 4.0,
+        "Body": 5.0,
+        "Aroma intensity": 6.0,
+        "Carbonation": 5.0
+      },
+      "aroma": "Toasted biscuit, orange marmalade and a gentle earthy, floral hop note from East Kent Goldings. Subtle caramel aromas develop as the beer warms.",
+      "palate": "A crisp malt backbone with a dry, lightly bitter finish. Balanced, sessionable and moreish, with gentle citrus character and a lingering biscuit note.",
+      "notes": ["Biscuit", "Marmalade", "Earthy hops"],
+      "ingredients": [
+        "Maris Otter pale malt",
+        "Medium crystal malt",
+        "East Kent Goldings hops",
+        "Fuggles hops",
+        "English ale yeast"
+      ],
+      "glass": "Nonic pint",
+      "pour": "Hand-pulled from a properly conditioned cask, with a sparkler used when a tighter, creamier head is preferred.",
+      "pairing": "Scotch Egg & Piccalilli"
+    },
+    {
+      "id": "beers-2",
+      "name": "Kentish Heritage Pale Ale",
+      "brewery": "Weald & Coast Brewing · Kent",
+      "style": "English Pale Ale",
+      "origin": "England",
+      "price": "⅓ pint £5.60",
+      "abv": 4.5,
+      "ibu": 32.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 4.0,
+        "Sweetness": 4.0,
+        "Body": 4.0,
+        "Aroma intensity": 5.0,
+        "Carbonation": 4.0
+      },
+      "aroma": "Fresh bread crust, dried grass and delicate floral hops. Light citrus peel and a faint honeyed malt character appear beneath the herbal aromas.",
+      "palate": "A medium-light body with soft biscuit malt, restrained sweetness and a refreshing herbal bitterness. The finish is clean and moderately dry, allowing the traditional hop character to remain noticeable without dominating.",
+      "notes": ["Bread crust", "Floral hops", "Citrus peel"],
+      "ingredients": [
+        "English pale ale malt",
+        "Light crystal malt",
+        "East Kent Goldings hops",
+        "Challenger hops",
+        "English ale yeast"
+      ],
+      "glass": "Nonic pint",
+      "pour": "Served from a conditioned cask with natural, low carbonation. Allow the beer to settle briefly before serving.",
+      "pairing": "Mini Pork Pies & English Mustard"
+    },
+    {
+      "id": "beers-3",
+      "name": "Copper Lane Best Bitter",
+      "brewery": "Copper Lane Brewery · Warwickshire",
+      "style": "English Best Bitter",
+      "origin": "England",
+      "price": "⅓ pint £5.40",
+      "abv": 4.2,
+      "ibu": 28.0,
+      "temperature": "11–13°C",
+      "profile": {
+        "Bitterness": 4.0,
+        "Sweetness": 5.0,
+        "Body": 5.0,
+        "Aroma intensity": 4.0,
+        "Carbonation": 3.0
+      },
+      "aroma": "Toasted bread, light caramel and subtle earthy hops. Delicate nutty notes accompany a traditional malt-forward aroma.",
+      "palate": "Rounded malt flavours introduce gentle toffee sweetness before a moderate herbal bitterness develops. The finish is balanced, slightly dry and pleasantly malty, with a soft texture typical of a well-conditioned cask bitter.",
+      "notes": ["Toffee", "Toasted bread", "Herbal hops"],
+      "ingredients": [
+        "Maris Otter pale malt",
+        "Medium crystal malt",
+        "Amber malt",
+        "Fuggles hops",
+        "Challenger hops",
+        "English ale yeast"
+      ],
+      "glass": "Nonic pint",
+      "pour": "Hand-pulled from cask with a modest, natural head. Avoid excessive agitation to preserve the beer's soft carbonation.",
+      "pairing": "Mature Cheddar & Onion Chutney"
+    },
+    {
+      "id": "beers-4",
+      "name": "Dockside London Porter",
+      "brewery": "Dockside Craft Brewery · London",
+      "style": "London Porter",
+      "origin": "England",
+      "price": "⅓ pint £6.20",
+      "abv": 5.3,
+      "ibu": 30.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 5.0,
+        "Sweetness": 5.0,
+        "Body": 7.0,
+        "Aroma intensity": 7.0,
+        "Carbonation": 4.0
+      },
+      "aroma": "Freshly roasted coffee, dark chocolate and toasted hazelnuts. Subtle molasses and brown bread aromas add complexity to the roasted malt profile.",
+      "palate": "A smooth, medium-full body with cocoa, roasted grain and restrained caramel sweetness. Gentle bitterness balances the darker malt flavours, leading to a lingering coffee-like finish without excessive dryness.",
+      "notes": ["Coffee", "Dark chocolate", "Toasted nuts"],
+      "ingredients": [
+        "Maris Otter pale malt",
+        "Brown malt",
+        "Chocolate malt",
+        "Medium crystal malt",
+        "Fuggles hops",
+        "English ale yeast"
+      ],
+      "glass": "Nonic pint or tulip glass",
+      "pour": "Pour steadily into a clean glass, allowing a compact tan head to form. Serve slightly warmer than pale lager to reveal roasted aromas.",
+      "pairing": "Smoked Ham Hock Croquettes"
+    },
+    {
+      "id": "beers-5",
+      "name": "Yorkshire Velvet Oat Stout",
+      "brewery": "Northern Moor Brewing · Yorkshire",
+      "style": "Oatmeal Stout",
+      "origin": "England",
+      "price": "⅓ pint £6.40",
+      "abv": 5.1,
+      "ibu": 25.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 4.0,
+        "Sweetness": 5.0,
+        "Body": 8.0,
+        "Aroma intensity": 7.0,
+        "Carbonation": 3.0
+      },
+      "aroma": "Dark cocoa, freshly ground coffee and roasted barley. Gentle notes of vanilla and toasted oats contribute to a rounded, dessert-like aroma.",
+      "palate": "A velvety texture created by the addition of oats, with rich chocolate flavours and moderate roasted bitterness. The finish is smooth and slightly dry, with lingering cocoa and coffee notes.",
+      "notes": ["Cocoa", "Coffee", "Toasted oats"],
+      "ingredients": [
+        "English pale malt",
+        "Flaked oats",
+        "Roasted barley",
+        "Chocolate malt",
+        "East Kent Goldings hops",
+        "English ale yeast"
+      ],
+      "glass": "Tulip pint",
+      "pour": "Pour slowly to preserve the soft body and form a dense, creamy head. Avoid serving excessively cold.",
+      "pairing": "Dark Chocolate Truffles"
+    },
+    {
+      "id": "beers-6",
+      "name": "Highland Golden Ale",
+      "brewery": "Highland Glen Brewing · Perthshire",
+      "style": "Scottish Golden Ale",
+      "origin": "Scotland",
+      "price": "⅓ pint £5.70",
+      "abv": 4.2,
+      "ibu": 22.0,
+      "temperature": "8–10°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 4.0,
+        "Body": 4.0,
+        "Aroma intensity": 5.0,
+        "Carbonation": 5.0
+      },
+      "aroma": "Light biscuit malt, fresh grain and delicate floral hops. A mild lemon zest aroma accompanies subtle honeyed notes.",
+      "palate": "Refreshing and lightly malty, with soft cereal flavours and restrained bitterness. Gentle carbonation supports a clean, crisp finish that makes the beer particularly approachable.",
+      "notes": ["Biscuit", "Lemon zest", "Fresh grain"],
+      "ingredients": [
+        "Scottish pale malt",
+        "Light Munich malt",
+        "Golden Promise malt",
+        "First Gold hops",
+        "Scottish ale yeast"
+      ],
+      "glass": "Nonic pint",
+      "pour": "Pour steadily along the side of the glass before straightening to create a moderate white head.",
+      "pairing": "Smoked Salmon Oatcakes"
+    },
+    {
+      "id": "beers-7",
+      "name": "Edinburgh Amber Heavy",
+      "brewery": "Old Town Brewing House · Edinburgh",
+      "style": "Scottish Heavy",
+      "origin": "Scotland",
+      "price": "⅓ pint £5.90",
+      "abv": 4.5,
+      "ibu": 21.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 6.0,
+        "Body": 6.0,
+        "Aroma intensity": 5.0,
+        "Carbonation": 4.0
+      },
+      "aroma": "Toasted malt, soft caramel and freshly baked brown bread. Subtle nutty notes provide depth without an intense roasted character.",
+      "palate": "A rounded malt-forward beer with caramel, light toffee and toasted grain flavours. Hop bitterness remains restrained, allowing the malt to dominate. The finish is smooth with gentle residual sweetness.",
+      "notes": ["Caramel", "Brown bread", "Toasted nuts"],
+      "ingredients": [
+        "Golden Promise malt",
+        "Medium crystal malt",
+        "Munich malt",
+        "Roasted barley",
+        "Fuggles hops",
+        "Scottish ale yeast"
+      ],
+      "glass": "Nonic pint",
+      "pour": "Serve with moderate carbonation and a soft cream-coloured head, allowing the toasted malt aromas to develop.",
+      "pairing": "Mini Haggis Bonbons & Pepper Sauce"
+    },
+    {
+      "id": "beers-8",
+      "name": "Highland Wee Heavy Reserve",
+      "brewery": "Highland Glen Brewing · Perthshire",
+      "style": "Scotch Ale / Wee Heavy",
+      "origin": "Scotland",
+      "price": "125 ml £7.20",
+      "abv": 8.0,
+      "ibu": 25.0,
+      "temperature": "12–14°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 8.0,
+        "Body": 9.0,
+        "Aroma intensity": 8.0,
+        "Carbonation": 3.0
+      },
+      "aroma": "Rich toffee, dark caramel, dried figs and raisins. Subtle toasted bread and nutty malt aromas develop as the beer reaches serving temperature.",
+      "palate": "Full-bodied and malt-intensive, with layers of caramel, dried fruit and lightly toasted sugar. A warming alcohol character supports the rich sweetness without overwhelming it. The finish is long, smooth and gently warming.",
+      "notes": ["Toffee", "Raisins", "Dark caramel"],
+      "ingredients": [
+        "Golden Promise malt",
+        "Munich malt",
+        "Dark crystal malt",
+        "Small addition of roasted barley",
+        "East Kent Goldings hops",
+        "Scottish ale yeast"
+      ],
+      "glass": "Snifter or small tulip glass",
+      "pour": "Serve in a smaller measure with minimal agitation. Allow a few minutes for the malt and dried fruit aromas to open.",
+      "pairing": "Sticky Toffee Pudding Bites"
+    },
+    {
+      "id": "beers-9",
+      "name": "Bohemian Meadow Pilsner",
+      "brewery": "Meadow Gate Brewery · Bohemia",
+      "style": "Czech-Style Pilsner",
+      "origin": "Czech Republic",
+      "price": "⅓ pint £5.90",
+      "abv": 4.8,
+      "ibu": 34.0,
+      "temperature": "5–7°C",
+      "profile": {
+        "Bitterness": 5.0,
+        "Sweetness": 3.0,
+        "Body": 4.0,
+        "Aroma intensity": 5.0,
+        "Carbonation": 7.0
+      },
+      "aroma": "Fresh-cut grass, herbal hops and light cracker-like malt. Subtle floral aromas contribute to a clean and refreshing character.",
+      "palate": "Crisp and refreshing with a rounded pale malt foundation. Distinct herbal bitterness develops across the palate before giving way to a clean, moderately dry finish.",
+      "notes": ["Herbal hops", "Fresh grass", "Crackers"],
+      "ingredients": [
+        "Czech pilsner malt",
+        "Saaz hops",
+        "Lager yeast",
+        "Soft brewing water"
+      ],
+      "glass": "Pilsner glass",
+      "pour": "Pour in stages into a clean glass, allowing a generous white foam head to develop.",
+      "pairing": "Salted Pretzel Bites"
+    },
+    {
+      "id": "beers-10",
+      "name": "English Garden Golden Ale",
+      "brewery": "Meadowbrook Ales · Hampshire",
+      "style": "English Golden Ale",
+      "origin": "England",
+      "price": "⅓ pint £5.60",
+      "abv": 4.3,
+      "ibu": 26.0,
+      "temperature": "8–10°C",
+      "profile": {
+        "Bitterness": 4.0,
+        "Sweetness": 3.0,
+        "Body": 4.0,
+        "Aroma intensity": 6.0,
+        "Carbonation": 5.0
+      },
+      "aroma": "Fresh lemon peel, meadow flowers and subtle grassy hops. Soft biscuit malt provides a delicate background.",
+      "palate": "Light-bodied with refreshing citrus notes, gentle malt sweetness and a clean herbal bitterness. The finish is crisp and relatively dry, making the beer easy to pair with lighter food.",
+      "notes": ["Lemon peel", "Floral hops", "Biscuit"],
+      "ingredients": [
+        "Extra pale malt",
+        "Wheat malt",
+        "First Gold hops",
+        "East Kent Goldings hops",
+        "English ale yeast"
+      ],
+      "glass": "Nonic pint",
+      "pour": "Serve with a light head to highlight its fresh hop character and maintain moderate carbonation.",
+      "pairing": "Mini Fish Goujons & Tartar Sauce"
+    },
+    {
+      "id": "beers-11",
+      "name": "Pacific Coast Pale Ale",
+      "brewery": "Pacific Horizon Brewing · California",
+      "style": "American Pale Ale",
+      "origin": "United States",
+      "price": "⅓ pint £6.30",
+      "abv": 5.2,
+      "ibu": 42.0,
+      "temperature": "7–9°C",
+      "profile": {
+        "Bitterness": 6.0,
+        "Sweetness": 3.0,
+        "Body": 5.0,
+        "Aroma intensity": 8.0,
+        "Carbonation": 6.0
+      },
+      "aroma": "Fresh grapefruit, pine needles and sweet orange peel. Floral and lightly resinous hop notes dominate over a restrained biscuit malt background.",
+      "palate": "Bright citrus flavours lead into a firm, clean bitterness. A moderate malt backbone provides balance without excessive sweetness. The finish is dry, refreshing and gently resinous.",
+      "notes": ["Grapefruit", "Pine", "Orange peel"],
+      "ingredients": [
+        "American two-row pale malt",
+        "Light crystal malt",
+        "Cascade hops",
+        "Centennial hops",
+        "American ale yeast"
+      ],
+      "glass": "American pint or tulip glass",
+      "pour": "Pour gently to retain hop aroma and produce a moderate white head. Best served fresh to preserve its citrus character.",
+      "pairing": "Grilled Chicken Skewers"
+    },
+    {
+      "id": "beers-12",
+      "name": "Tropical Haze IPA",
+      "brewery": "New Wave Craft Brewing · Bristol",
+      "style": "New England IPA",
+      "origin": "England",
+      "price": "⅓ pint £6.80",
+      "abv": 6.0,
+      "ibu": 35.0,
+      "temperature": "7–9°C",
+      "profile": {
+        "Bitterness": 4.0,
+        "Sweetness": 6.0,
+        "Body": 7.0,
+        "Aroma intensity": 9.0,
+        "Carbonation": 5.0
+      },
+      "aroma": "Passion fruit, ripe mango, pineapple and freshly squeezed orange juice. Intense tropical hop aromas rise from the glass, supported by a soft citrus background.",
+      "palate": "Soft and juicy with a rounded mouthfeel created by oats and wheat. Tropical fruit flavours dominate, while bitterness remains relatively restrained. The finish is smooth with lingering citrus and fruit character.",
+      "notes": ["Mango", "Passion fruit", "Pineapple"],
+      "ingredients": [
+        "Extra pale malt",
+        "Flaked oats",
+        "Wheat malt",
+        "Citra hops",
+        "Mosaic hops",
+        "New England ale yeast"
+      ],
+      "glass": "IPA glass or tulip",
+      "pour": "Pour gently without shaking the container. The natural haze is part of the intended appearance, and the beer should retain a soft white head.",
+      "pairing": "Mango & Chilli Chicken Bites"
+    },
+    {
+      "id": "beers-13",
+      "name": "West Coast Horizon IPA",
+      "brewery": "Pacific Horizon Brewing · California",
+      "style": "West Coast IPA",
+      "origin": "United States",
+      "price": "⅓ pint £7.10",
+      "abv": 6.7,
+      "ibu": 65.0,
+      "temperature": "7–10°C",
+      "profile": {
+        "Bitterness": 9.0,
+        "Sweetness": 3.0,
+        "Body": 6.0,
+        "Aroma intensity": 9.0,
+        "Carbonation": 7.0
+      },
+      "aroma": "Fresh pine resin, grapefruit zest, orange peel and subtle herbal notes. Intense American hop character creates a sharp, distinctive aroma.",
+      "palate": "Assertive bitterness supported by a clean, moderately dry malt foundation. Citrus and pine flavours dominate, followed by a long, resinous finish with very little residual sweetness.",
+      "notes": ["Pine resin", "Grapefruit", "Citrus zest"],
+      "ingredients": [
+        "American pale malt",
+        "Light crystal malt",
+        "Chinook hops",
+        "Centennial hops",
+        "Simcoe hops",
+        "American ale yeast"
+      ],
+      "glass": "IPA glass",
+      "pour": "Pour with a moderate head to release volatile hop aromas. Avoid excessively cold serving temperatures.",
+      "pairing": "Spiced Pulled Pork Sliders"
+    },
+    {
+      "id": "beers-14",
+      "name": "Imperial Hop Reserve",
+      "brewery": "Northpoint Craft Brewing · Manchester",
+      "style": "Double IPA",
+      "origin": "England",
+      "price": "125 ml £7.50",
+      "abv": 8.0,
+      "ibu": 85.0,
+      "temperature": "9–11°C",
+      "profile": {
+        "Bitterness": 10.0,
+        "Sweetness": 5.0,
+        "Body": 8.0,
+        "Aroma intensity": 10.0,
+        "Carbonation": 6.0
+      },
+      "aroma": "Concentrated grapefruit, pine, tropical fruit and resinous hops. A subtle honeyed malt aroma balances the powerful hop expression.",
+      "palate": "Intensely hop-forward, with pronounced citrus bitterness and substantial malt support. Full-bodied with a warming character, the beer develops layers of resin, grapefruit peel and tropical fruit before a long, dry, bitter finish.",
+      "notes": ["Grapefruit peel", "Resin", "Tropical hops"],
+      "ingredients": [
+        "American pale malt",
+        "Munich malt",
+        "Dextrose",
+        "Citra hops",
+        "Columbus hops",
+        "Simcoe hops",
+        "American ale yeast"
+      ],
+      "glass": "Small IPA glass or tulip",
+      "pour": "Serve in a smaller measure to concentrate the aroma and encourage slower sensory evaluation.",
+      "pairing": "Mature Cheddar & Chilli Jam"
+    },
+    {
+      "id": "beers-15",
+      "name": "Brabant White",
+      "brewery": "Brabant Heritage Brewers · Flemish Brabant",
+      "style": "Belgian Witbier",
+      "origin": "Belgium",
+      "price": "⅓ pint £6.10",
+      "abv": 4.9,
+      "ibu": 14.0,
+      "temperature": "5–7°C",
+      "profile": {
+        "Bitterness": 2.0,
+        "Sweetness": 4.0,
+        "Body": 5.0,
+        "Aroma intensity": 7.0,
+        "Carbonation": 7.0
+      },
+      "aroma": "Fresh orange peel, coriander seed and delicate wheat aromas. Light herbal and floral notes contribute to its refreshing character.",
+      "palate": "Soft wheat flavours and lively carbonation create a light, creamy mouthfeel. Citrus and gentle spice dominate, followed by a refreshing, mildly tart finish with restrained bitterness.",
+      "notes": ["Orange peel", "Coriander", "Wheat"],
+      "ingredients": [
+        "Belgian pilsner malt",
+        "Unmalted wheat",
+        "Flaked oats",
+        "Coriander seeds",
+        "Dried orange peel",
+        "Noble hops",
+        "Belgian witbier yeast"
+      ],
+      "glass": "Witbier tumbler",
+      "pour": "Tilt the glass initially, then straighten to form a generous head. Naturally suspended yeast and proteins contribute to the beer's characteristic haze.",
+      "pairing": "Fresh Goat's Cheese & Herb Crackers"
+    },
+    {
+      "id": "beers-16",
+      "name": "Golden Farmhouse Saison",
+      "brewery": "Ferme du Vallon · Wallonia",
+      "style": "Belgian Saison",
+      "origin": "Belgium",
+      "price": "⅓ pint £6.70",
+      "abv": 5.8,
+      "ibu": 28.0,
+      "temperature": "8–10°C",
+      "profile": {
+        "Bitterness": 5.0,
+        "Sweetness": 2.0,
+        "Body": 4.0,
+        "Aroma intensity": 8.0,
+        "Carbonation": 9.0
+      },
+      "aroma": "Freshly cracked black pepper, lemon zest, dried herbs and subtle orchard fruit. Distinctive fermentation aromas contribute a rustic, spicy complexity.",
+      "palate": "Highly attenuated and dry, with lively carbonation and peppery yeast character. Light citrus acidity and moderate herbal bitterness produce a crisp, refreshing finish.",
+      "notes": ["White pepper", "Lemon", "Dried herbs"],
+      "ingredients": [
+        "Belgian pilsner malt",
+        "Wheat malt",
+        "Vienna malt",
+        "Styrian Goldings hops",
+        "Belgian saison yeast"
+      ],
+      "glass": "Tulip glass",
+      "pour": "Pour gradually to control the lively foam and preserve the beer's highly carbonated character.",
+      "pairing": "Ash-Coated Soft Cheese"
+    },
+    {
+      "id": "beers-17",
+      "name": "Abbey Amber Dubbel",
+      "brewery": "Abbey Gate Brewing · Namur",
+      "style": "Belgian Dubbel",
+      "origin": "Belgium",
+      "price": "⅓ pint £7.20",
+      "abv": 6.8,
+      "ibu": 20.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 7.0,
+        "Body": 7.0,
+        "Aroma intensity": 8.0,
+        "Carbonation": 7.0
+      },
+      "aroma": "Raisins, dark caramel, ripe plums and subtle baking spices. Complex yeast-derived fruit aromas blend with the rich malt character.",
+      "palate": "Rounded dark fruit flavours with notes of caramel, toasted sugar and dried figs. Moderate carbonation balances the malt richness, producing a surprisingly smooth finish with restrained bitterness.",
+      "notes": ["Raisins", "Dark caramel", "Plum"],
+      "ingredients": [
+        "Belgian pilsner malt",
+        "Munich malt",
+        "Special B malt",
+        "Dark Belgian candi syrup",
+        "Styrian Goldings hops",
+        "Belgian abbey yeast"
+      ],
+      "glass": "Belgian chalice",
+      "pour": "Pour slowly into a clean chalice, leaving the final yeast sediment in the bottle if a clearer presentation is preferred.",
+      "pairing": "Mature Gouda"
+    },
+    {
+      "id": "beers-18",
+      "name": "Belgian Tripel Reserve",
+      "brewery": "Abbey Gate Brewing · Namur",
+      "style": "Belgian Tripel",
+      "origin": "Belgium",
+      "price": "125 ml £7.40",
+      "abv": 8.0,
+      "ibu": 30.0,
+      "temperature": "9–11°C",
+      "profile": {
+        "Bitterness": 5.0,
+        "Sweetness": 5.0,
+        "Body": 7.0,
+        "Aroma intensity": 9.0,
+        "Carbonation": 9.0
+      },
+      "aroma": "Ripe pear, banana, clove and white pepper. Floral hop notes and gentle honey-like malt aromas add depth.",
+      "palate": "A deceptively light golden beer with substantial strength and complexity. Fruity yeast character, restrained malt sweetness and lively carbonation create a dry, spicy finish with gentle alcohol warmth.",
+      "notes": ["Pear", "Clove", "White pepper"],
+      "ingredients": [
+        "Belgian pilsner malt",
+        "Light Belgian candi sugar",
+        "Saaz hops",
+        "Styrian Goldings hops",
+        "Belgian tripel yeast"
+      ],
+      "glass": "Belgian tulip or chalice",
+      "pour": "Pour slowly to manage the abundant foam. Serve in a stemmed glass to concentrate the complex fermentation aromas.",
+      "pairing": "Aged Comté"
+    },
+    {
+      "id": "beers-19",
+      "name": "Dark Abbey Quadrupel",
+      "brewery": "Abbey Gate Brewing · Namur",
+      "style": "Belgian Quadrupel",
+      "origin": "Belgium",
+      "price": "125 ml £8.20",
+      "abv": 9.5,
+      "ibu": 25.0,
+      "temperature": "12–14°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 8.0,
+        "Body": 9.0,
+        "Aroma intensity": 9.0,
+        "Carbonation": 7.0
+      },
+      "aroma": "Dried figs, raisins, dark cherries and caramelised sugar. Subtle clove-like spice and warming alcohol notes contribute to the complex aroma.",
+      "palate": "Rich and full-bodied with concentrated dark fruit, toffee and malt sweetness. Lively carbonation prevents the beer from feeling overly heavy, while a warming finish reveals layers of dried fruit and spice.",
+      "notes": ["Figs", "Raisins", "Toffee"],
+      "ingredients": [
+        "Belgian pilsner malt",
+        "Munich malt",
+        "Special B malt",
+        "Dark candi syrup",
+        "Styrian Goldings hops",
+        "Belgian abbey yeast"
+      ],
+      "glass": "Belgian chalice or snifter",
+      "pour": "Serve in a smaller measure and allow the beer to warm gradually in the glass to reveal its full aromatic complexity.",
+      "pairing": "Blue Cheese & Fig Compote"
+    },
+    {
+      "id": "beers-20",
+      "name": "Munich Helles",
+      "brewery": "Isartor Brauhaus · Munich",
+      "style": "Munich Helles Lager",
+      "origin": "Germany",
+      "price": "⅓ pint £5.80",
+      "abv": 4.9,
+      "ibu": 18.0,
+      "temperature": "5–7°C",
+      "profile": {
+        "Bitterness": 2.0,
+        "Sweetness": 4.0,
+        "Body": 4.0,
+        "Aroma intensity": 4.0,
+        "Carbonation": 7.0
+      },
+      "aroma": "Fresh bread, soft grain and delicate floral hops. Light honey-like malt notes contribute to its traditional Bavarian character.",
+      "palate": "A smooth, malt-balanced lager with gentle bread-like flavours and low perceived bitterness. Moderate-to-high carbonation provides freshness, followed by a clean and lightly malty finish.",
+      "notes": ["Fresh bread", "Grain", "Floral hops"],
+      "ingredients": [
+        "German pilsner malt",
+        "Small proportion of Munich malt",
+        "Hallertau Mittelfrüh hops",
+        "German lager yeast"
+      ],
+      "glass": "Willi Becher",
+      "pour": "Pour with a steady stream to create a firm white foam head while preserving the beer's crisp carbonation.",
+      "pairing": "Bavarian Pretzel & Mustard Dip"
+    },
+    {
+      "id": "beers-21",
+      "name": "Czech Premium Pale Lager",
+      "brewery": "Bohemian Crown Brewery · Plzeň Region",
+      "style": "Czech Premium Pale Lager",
+      "origin": "Czech Republic",
+      "price": "⅓ pint £6.00",
+      "abv": 5.0,
+      "ibu": 38.0,
+      "temperature": "6–8°C",
+      "profile": {
+        "Bitterness": 6.0,
+        "Sweetness": 4.0,
+        "Body": 5.0,
+        "Aroma intensity": 6.0,
+        "Carbonation": 6.0
+      },
+      "aroma": "Fresh malt, herbal Saaz hops and delicate honeyed bread aromas. Subtle floral notes provide complexity without overwhelming the malt.",
+      "palate": "A rounded, slightly sweet malt introduction followed by distinctive herbal bitterness. Soft water character and moderate carbonation create a smooth texture, with a long, pleasantly bitter finish.",
+      "notes": ["Saaz hops", "Honeyed bread", "Herbal bitterness"],
+      "ingredients": [
+        "Czech pilsner malt",
+        "Saaz hops",
+        "Czech lager yeast",
+        "Soft brewing water"
+      ],
+      "glass": "Czech lager mug",
+      "pour": "A traditional two-stage pour produces a thick, creamy foam cap that helps soften the perception of bitterness.",
+      "pairing": "Mini Pork Schnitzel Bites"
+    },
+    {
+      "id": "beers-22",
+      "name": "German Pilsner",
+      "brewery": "Nordhafen Brauerei · Hamburg",
+      "style": "German Pils",
+      "origin": "Germany",
+      "price": "⅓ pint £5.90",
+      "abv": 4.8,
+      "ibu": 40.0,
+      "temperature": "5–7°C",
+      "profile": {
+        "Bitterness": 7.0,
+        "Sweetness": 2.0,
+        "Body": 3.0,
+        "Aroma intensity": 6.0,
+        "Carbonation": 8.0
+      },
+      "aroma": "Fresh grass, herbal hops, white flowers and a faint cracker-like malt aroma.",
+      "palate": "Light-bodied, crisp and noticeably dry. Pronounced hop bitterness develops quickly and continues through a long, refreshing finish. The clean malt profile allows the floral and herbal hops to remain prominent.",
+      "notes": ["Fresh grass", "Herbal hops", "Crackers"],
+      "ingredients": [
+        "German pilsner malt",
+        "Hallertau Tradition hops",
+        "Tettnang hops",
+        "German lager yeast"
+      ],
+      "glass": "Tall pilsner glass",
+      "pour": "Pour gradually to produce a compact white head and maintain the bright, lively carbonation.",
+      "pairing": "Lemon & Herb Fish Goujons"
+    },
+    {
+      "id": "beers-23",
+      "name": "Vienna Lager",
+      "brewery": "Stadtbräu Wien · Vienna",
+      "style": "Vienna Lager",
+      "origin": "Austria",
+      "price": "⅓ pint £6.20",
+      "abv": 5.2,
+      "ibu": 24.0,
+      "temperature": "7–9°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 5.0,
+        "Body": 6.0,
+        "Aroma intensity": 5.0,
+        "Carbonation": 6.0
+      },
+      "aroma": "Toasted bread crust, light caramel and subtle nutty malt aromas. Delicate floral hops provide background freshness.",
+      "palate": "A medium-bodied amber lager featuring toasted malt, biscuit and gentle caramel notes. Moderate carbonation and restrained bitterness produce a clean finish without the residual sweetness of stronger amber ales.",
+      "notes": ["Toasted bread", "Biscuit", "Caramel"],
+      "ingredients": [
+        "Vienna malt",
+        "German pilsner malt",
+        "Light Munich malt",
+        "Hallertau Mittelfrüh hops",
+        "Lager yeast"
+      ],
+      "glass": "Lager mug or Willi Becher",
+      "pour": "Pour smoothly to form a moderate foam head. Serve slightly warmer than a pale pilsner to highlight the toasted malt character.",
+      "pairing": "Smoked Cheese & Rye Crackers"
+    },
+    {
+      "id": "beers-24",
+      "name": "Munich Dunkel",
+      "brewery": "Isartor Brauhaus · Munich",
+      "style": "Munich Dunkel Lager",
+      "origin": "Germany",
+      "price": "⅓ pint £6.30",
+      "abv": 5.0,
+      "ibu": 20.0,
+      "temperature": "8–10°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 5.0,
+        "Body": 6.0,
+        "Aroma intensity": 6.0,
+        "Carbonation": 6.0
+      },
+      "aroma": "Freshly baked dark bread, toasted nuts and light chocolate. Subtle caramel aromas appear as the beer warms.",
+      "palate": "A rich but approachable dark lager with smooth toasted malt flavours and restrained bitterness. Gentle cocoa and nutty characteristics accompany a clean finish, with none of the intense roasted sharpness associated with some stouts.",
+      "notes": ["Dark bread", "Toasted nuts", "Cocoa"],
+      "ingredients": [
+        "Munich malt",
+        "Pilsner malt",
+        "Small proportion of Carafa Special malt",
+        "Hallertau hops",
+        "German lager yeast"
+      ],
+      "glass": "Traditional lager mug",
+      "pour": "Pour into a clean mug, allowing a medium cream-coloured head to form. A slightly warmer serving temperature brings out the malt complexity.",
+      "pairing": "Roast Beef Crostini"
+    },
+    {
+      "id": "beers-25",
+      "name": "Baltic Porter",
+      "brewery": "Baltic Harbour Brewing · Gdańsk",
+      "style": "Baltic Porter",
+      "origin": "Poland",
+      "price": "125 ml £7.00",
+      "abv": 7.5,
+      "ibu": 30.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 4.0,
+        "Sweetness": 7.0,
+        "Body": 8.0,
+        "Aroma intensity": 8.0,
+        "Carbonation": 5.0
+      },
+      "aroma": "Dark chocolate, roasted coffee, dried plums and caramelised sugar. A subtle toasted nut aroma adds depth.",
+      "palate": "Smooth and full-bodied, with complex dark malt flavours, cocoa, caramel and dried fruit. A clean fermentation profile gives the beer a rounded texture, while gentle bitterness prevents excessive sweetness.",
+      "notes": ["Chocolate", "Dried plum", "Coffee"],
+      "ingredients": [
+        "Munich malt",
+        "Pilsner malt",
+        "Dark crystal malt",
+        "Chocolate malt",
+        "Carafa Special malt",
+        "Marynka hops",
+        "Lager yeast"
+      ],
+      "glass": "Snifter or tulip",
+      "pour": "Serve in a smaller measure with moderate foam. Allow the beer to warm slightly to reveal its chocolate and dried fruit aromas.",
+      "pairing": "Dark Chocolate Mousse"
+    },
+    {
+      "id": "beers-26",
+      "name": "Midnight Oatmeal Stout",
+      "brewery": "Hearth & Grain Brewery · Northumberland",
+      "style": "Oatmeal Stout",
+      "origin": "England",
+      "price": "⅓ pint £6.50",
+      "abv": 5.2,
+      "ibu": 29.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 4.0,
+        "Sweetness": 6.0,
+        "Body": 8.0,
+        "Aroma intensity": 8.0,
+        "Carbonation": 3.0
+      },
+      "aroma": "Milk chocolate, roasted coffee beans, toasted oats and subtle vanilla-like notes. A gentle caramel background adds warmth.",
+      "palate": "A creamy, velvety stout with rich cocoa flavours and soft roasted bitterness. Oats contribute a rounded mouthfeel, while restrained carbonation creates a smooth, lingering chocolate finish.",
+      "notes": ["Milk chocolate", "Coffee", "Toasted oats"],
+      "ingredients": [
+        "Maris Otter pale malt",
+        "Flaked oats",
+        "Chocolate malt",
+        "Roasted barley",
+        "Medium crystal malt",
+        "East Kent Goldings hops",
+        "English ale yeast"
+      ],
+      "glass": "Tulip pint",
+      "pour": "Pour gently to form a dense tan head. Avoid serving too cold, as this can suppress the chocolate and roasted malt aromas.",
+      "pairing": "Chocolate-Dipped Shortbread"
+    },
+    {
+      "id": "beers-27",
+      "name": "Oak-Matured Imperial Stout",
+      "brewery": "Black Cask Brewing · Birmingham",
+      "style": "Oak-Aged Imperial Stout",
+      "origin": "England",
+      "price": "125 ml £9.20",
+      "abv": 10.0,
+      "ibu": 50.0,
+      "temperature": "12–14°C",
+      "profile": {
+        "Bitterness": 7.0,
+        "Sweetness": 8.0,
+        "Body": 10.0,
+        "Aroma intensity": 10.0,
+        "Carbonation": 3.0
+      },
+      "aroma": "Intense espresso, dark cocoa, roasted coffee and vanilla-like oak notes. Subtle toasted coconut and dried fruit aromas emerge as the beer warms.",
+      "palate": "Exceptionally full-bodied with concentrated roasted malt, chocolate and coffee flavours. Oak maturation introduces subtle woody tannins and vanilla notes, while the high alcohol content provides a warming sensation. The finish is long, rich and complex.",
+      "notes": ["Espresso", "Dark cocoa", "Oak vanilla"],
+      "ingredients": [
+        "English pale malt",
+        "Chocolate malt",
+        "Roasted barley",
+        "Dark crystal malt",
+        "Flaked oats",
+        "Columbus hops",
+        "English ale yeast",
+        "Toasted oak for maturation"
+      ],
+      "glass": "Snifter",
+      "pour": "Serve in a small measure and allow the beer to rest briefly in the glass. Gentle swirling helps release the complex roasted and oak-derived aromas.",
+      "pairing": "Dark Chocolate Ganache"
+    },
+    {
+      "id": "beers-28",
+      "name": "English Brown Ale",
+      "brewery": "Westbridge Traditional Ales · Oxfordshire",
+      "style": "English Brown Ale",
+      "origin": "England",
+      "price": "⅓ pint £5.80",
+      "abv": 4.7,
+      "ibu": 24.0,
+      "temperature": "10–12°C",
+      "profile": {
+        "Bitterness": 3.0,
+        "Sweetness": 6.0,
+        "Body": 6.0,
+        "Aroma intensity": 6.0,
+        "Carbonation": 4.0
+      },
+      "aroma": "Toasted hazelnuts, milk chocolate, biscuit and gentle caramel. Subtle dried fruit aromas complement the traditional English malt profile.",
+      "palate": "Smooth and malt-forward with gentle nutty sweetness, light chocolate and toasted bread flavours. Restrained bitterness provides balance, while the finish remains soft, rounded and slightly sweet.",
+      "notes": ["Hazelnut", "Caramel", "Milk chocolate"],
+      "ingredients": [
+        "Maris Otter pale malt",
+        "Brown malt",
+        "Medium crystal malt",
+        "Chocolate malt",
+        "Fuggles hops",
+        "English ale yeast"
+      ],
+      "glass": "Nonic pint",
+      "pour": "Serve with gentle carbonation and a modest cream-coloured head. A traditional cask presentation highlights the smooth malt character.",
+      "pairing": "Milk Chocolate Hazelnut Praline"
+    }
+  ],
+  "events": [
+    {
+      "id": "events-1",
+      "name": "The Great British Ale Trail",
+      "category": "Guided",
+      "description": "Four distinctive British ales, from crisp southern pale ales to rich northern stouts, presented alongside traditional pub-inspired food pairings.",
+      "date": "Fri 4 Dec 2026",
+      "time": "19:30",
+      "duration": "2h 30m",
+      "price": 45.0,
+      "booked": 18,
+      "capacity": 24,
+      "about": "Experience the regional diversity of British brewing through four carefully selected ales representing different styles and traditions. The evening begins with a refreshing pale ale before progressing through amber, porter and stout, allowing guests to appreciate how malt selection, fermentation and brewing techniques influence the finished drink.\nEach tasting is accompanied by a small food pairing chosen to complement or contrast with the beer's defining characteristics. The host explains the origins of each style, highlights important flavour notes and demonstrates how food can change the perception of bitterness, sweetness and body.\nThis relaxed, guided session is suitable for guests discovering traditional British ales for the first time as well as those looking to expand their appreciation of regional brewing.",
+      "programme": "19:30 — Welcome & Palate Preparation\nIntroduction to the evening's beer styles, tasting order and basic sensory evaluation. Sparkling water and plain crackers are provided.\n19:45 — Kentish Heritage Pale Ale\nEnglish Pale Ale · 4.5% ABV — paired with Mini Pork Pies & English Mustard.\nA balanced pale ale with biscuit malt, light floral hop notes and moderate bitterness.\n20:10 — Copper Lane Best Bitter\nEnglish Bitter · 4.2% ABV — paired with Mature Cheddar & Onion Chutney.\nA traditional amber-coloured ale offering toasted malt, gentle caramel sweetness and earthy hops.\n20:40 — Dockside London Porter\nLondon Porter · 5.3% ABV — paired with Smoked Ham Croquettes.\nRoasted malt aromas, coffee undertones and a smooth finish complement the savoury richness of the croquettes.\n21:05 — Yorkshire Velvet Oat Stout\nOatmeal Stout · 5.1% ABV — paired with Dark Chocolate Truffles.\nA creamy, full-bodied stout featuring cocoa, roasted grain and soft coffee notes.\n21:35 — Favourite Pour & Questions\nGuests revisit their preferred beer and discuss the differences between traditional British styles.\n22:00 — Session Ends",
+      "information": "Host: Resident Beer Specialist\nLocation: Private Tasting Room\nGroup size: Up to 24 guests\nMeasures: Approx. ⅓ pint per beer\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Four beer samples, four food pairings, water and tasting notes\nAllergen information: Gluten, milk, eggs and mustard may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-2",
+      "name": "Orchard to Glass: British Cider Discovery",
+      "category": "Guided",
+      "description": "Discover five British ciders, from bright modern apple blends to complex traditional farmhouse styles, with carefully selected cheese and savoury pairings.",
+      "date": "Thu 10 Dec 2026",
+      "time": "19:00",
+      "duration": "2h",
+      "price": 39.0,
+      "booked": 11,
+      "capacity": 20,
+      "about": "British cider is far more diverse than its familiar sweet and sparkling varieties might suggest. This session explores the relationship between apple selection, fermentation, tannin and acidity, introducing guests to five contrasting cider styles.\nThe experience begins with a light, fruit-forward cider before moving towards drier, more structured examples. Guests learn how dessert, culinary and traditional cider apples contribute different characteristics, from fresh green-apple acidity to earthy tannins and mature orchard aromas.\nSmall food pairings demonstrate cider's versatility with cheese, pork, pastry and mildly spiced dishes. The evening concludes with a guided comparison of sweetness, acidity and finish.",
+      "programme": "19:00 — Orchard Introduction\nA short introduction to British cider regions, apple varieties and fermentation techniques.\n19:15 — Orchard Blossom Medium Cider\nMedium Sparkling Cider · 4.5% ABV — paired with Apple & Cheddar Tartlets.\nFresh apple aromas, gentle sweetness and lively carbonation make this an approachable first tasting.\n19:35 — West Country Dry Reserve\nTraditional Dry Cider · 6.2% ABV — paired with Somerset Cheddar & Oat Biscuits.\nA structured cider with noticeable tannin, mature apple character and a dry finish.\n20:00 — Herefordshire Golden Apple\nMedium-Dry Cider · 5.4% ABV — paired with Honey-Glazed Sausage Bites.\nBalanced acidity and rounded fruit flavours complement the savoury sweetness of the glaze.\n20:20 — Perry Orchard Selection\nTraditional Perry · 5.0% ABV — paired with Blue Cheese & Pear Crostini.\nMade from pears rather than apples, this delicate drink introduces floral aromas and a softer fruit profile.\n20:40 — Farmhouse Heritage Cider\nStill Farmhouse Cider · 6.5% ABV — paired with Pork & Sage Sausage Roll.\nA fuller, tannic cider with earthy orchard notes and an extended dry finish.\n21:00 — Closing Discussion",
+      "information": "Host: Cider Tasting Specialist\nLocation: Private Tasting Room\nGroup size: Up to 20 guests\nMeasures: Five 100 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Five cider and perry samples, food pairings and a tasting guide\nAllergen information: Gluten, milk and sulphites may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-3",
+      "name": "Hops Around the World",
+      "category": "Expert-Led",
+      "description": "Explore six hop-driven beers from different brewing traditions, with a focus on bitterness, aroma, dry hopping and modern IPA styles.",
+      "date": "Sat 12 Dec 2026",
+      "time": "18:30",
+      "duration": "2h 45m",
+      "price": 52.0,
+      "booked": 14,
+      "capacity": 22,
+      "about": "From delicate European hop character to the bold tropical aromas of modern American IPAs, this guided tasting examines how different hop varieties shape the flavour and aroma of beer.\nThe session introduces guests to six contrasting styles, arranged from lighter and more restrained beers to stronger, intensely aromatic examples. The host discusses hop additions, dry hopping, perceived bitterness and the influence of malt balance on the drinking experience.\nSelected food accompaniments provide opportunities to explore how bitterness interacts with salt, fat, spice and sweetness. Guests are encouraged to compare their sensory impressions throughout the evening.",
+      "programme": "18:30 — Welcome & Hop Aroma Introduction\nAn introduction to common hop aroma families, including floral, herbal, citrus, resinous and tropical notes.\n18:45 — Bohemian Meadow Pilsner\nCzech-Style Pilsner · 4.8% ABV — paired with Salted Pretzel Bites.\nHerbal hop aromas, crisp malt and a clean bitterness.\n19:05 — English Garden Golden Ale\nEnglish Golden Ale · 4.3% ABV — paired with Mini Fish Goujons & Tartar Sauce.\nLight floral hops and subtle citrus over a delicate malt base.\n19:25 — Pacific Coast Pale Ale\nAmerican Pale Ale · 5.2% ABV — paired with Grilled Chicken Skewers.\nGrapefruit, pine and citrus zest with moderate bitterness.\n19:50 — Palate Break\nWater and neutral crackers are served before the more intense hop-forward styles.\n20:00 — Tropical Haze IPA\nNew England IPA · 6.0% ABV — paired with Mango & Chilli Chicken Bites.\nA soft, hazy beer featuring tropical fruit aromas and restrained perceived bitterness.\n20:25 — West Coast Horizon IPA\nWest Coast IPA · 6.7% ABV — paired with Spiced Pulled Pork Sliders.\nPronounced citrus, pine and resinous hops with a firm, dry finish.\n20:50 — Imperial Hop Reserve\nDouble IPA · 8.0% ABV — paired with Mature Cheddar & Chilli Jam.\nConcentrated hop intensity, full malt support and a lingering bitter finish.\n21:10 — Guided Hop Comparison\nGuests examine the differences between hop aroma intensity, bitterness and mouthfeel.\n21:15 — Session Ends",
+      "information": "Host: Craft Beer Specialist\nLocation: Private Tasting Room\nGroup size: Up to 22 guests\nMeasures: Six 100 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Six beer samples, food pairings and tasting notes\nAllergen information: Gluten, milk, eggs and fish may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-4",
+      "name": "The Perfect Pint & Plate",
+      "category": "Food Pairing",
+      "description": "A four-course tasting experience exploring how different beer styles enhance savoury dishes and desserts.",
+      "date": "Thu 17 Dec 2026",
+      "time": "19:00",
+      "duration": "2h 30m",
+      "price": 59.0,
+      "booked": 12,
+      "capacity": 16,
+      "about": "This food-focused session presents beer as a versatile accompaniment to carefully prepared dishes rather than simply a drink served alongside a meal.\nFour tasting courses are matched with beers selected for their acidity, carbonation, bitterness, roasted flavours and malt sweetness. Guests discover how complementary flavours create harmony while contrasting characteristics can refresh the palate or balance a rich dish.\nThe evening includes explanations from a tasting host and food-service team, with each course introduced before the pairing is served. Particular attention is given to how the same food can taste different depending on the accompanying beer.",
+      "programme": "19:00 — Welcome & Pairing Principles\nIntroduction to flavour intensity, contrast, complementary aromas and palate cleansing.\n19:20 — First Course: Crisp & Refreshing\nBeer: Classic Continental Pilsner · 4.8% ABV\nDish: Beer-Battered Cod Bites with Lemon Aioli.\nLight carbonation and crisp bitterness help balance the richness of the fried coating.\n19:50 — Second Course: Malt & Savoury Depth\nBeer: Traditional English Amber Ale · 4.7% ABV\nDish: Slow-Cooked Beef & Ale Mini Pie.\nToasted malt flavours reinforce the savoury pastry and slow-cooked filling.\n20:20 — Third Course: Hops & Spice\nBeer: Citrus Session IPA · 4.3% ABV\nDish: Spiced Chicken with Roasted Pepper Relish.\nThe beer's citrus aroma complements the relish while carbonation refreshes the palate.\n20:50 — Fourth Course: Roasted Malt & Chocolate\nBeer: Chocolate Oat Stout · 5.6% ABV\nDish: Dark Chocolate Brownie with Vanilla Cream.\nRoasted cocoa notes mirror the dessert, while the stout's mild bitterness balances its sweetness.\n21:20 — Final Pairing Discussion\nThe host reviews the four pairing approaches and answers questions.\n21:30 — Session Ends",
+      "information": "Host: Beer Specialist & Food Pairing Host\nLocation: Private Dining Area\nGroup size: Up to 16 guests\nMeasures: Four 125 ml beer samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Four tasting dishes, four beer samples and guided explanations\nDietary requests: Advance notice required\nAllergen information: Gluten, fish, eggs, milk and other allergens may be present",
+      "location": "Private Dining Area"
+    },
+    {
+      "id": "events-5",
+      "name": "Winter Warmers: Dark Beer Evening",
+      "category": "Seasonal",
+      "description": "An intimate evening featuring rich porters, traditional stouts and warming winter ales, accompanied by savoury bites and chocolate-based desserts.",
+      "date": "Sat 19 Dec 2026",
+      "time": "20:00",
+      "duration": "2h",
+      "price": 42.0,
+      "booked": 9,
+      "capacity": 18,
+      "about": "Dark beers offer a remarkable range of flavours, extending far beyond the familiar roasted bitterness associated with stout. This seasonal tasting introduces four examples that demonstrate the influence of malt roasting, fermentation and ageing on aroma, colour and texture.\nGuests begin with a smooth brown porter before exploring stronger, more complex beers featuring notes of dark fruit, toasted nuts, coffee and chocolate.\nThe session includes a guided aroma comparison and small seasonal food pairings. Particular attention is given to the relationship between roasted malt, dessert flavours and rich savoury ingredients.",
+      "programme": "20:00 — Welcome & Dark Malt Introduction\nIntroduction to malt roasting, beer colour and the different aroma profiles found in dark beer.\n20:15 — Hearthstone Brown Porter\nBrown Porter · 4.8% ABV — paired with Mushroom & Thyme Tartlets.\nToasted nuts, cocoa and gentle coffee notes with a smooth finish.\n20:40 — Midnight Oatmeal Stout\nOatmeal Stout · 5.2% ABV — paired with Chocolate-Dipped Shortbread.\nA creamy body with roasted grain, chocolate and soft caramel characteristics.\n21:05 — Old Cellar Winter Ale\nStrong English Ale · 7.0% ABV — paired with Stilton & Walnut Crostini.\nRich malt, dried fruit and warming caramel flavours.\n21:30 — Imperial Midnight Reserve\nImperial Stout · 8.5% ABV — paired with Dark Chocolate Ganache.\nAn intense, full-bodied stout with espresso, dark cocoa and roasted malt.\n21:50 — Final Aroma Comparison\nDiscussion of roasting intensity, body and the differences between porter, stout and strong ale.\n22:00 — Session Ends",
+      "information": "Host: Senior Beer Specialist\nLocation: Private Tasting Room\nGroup size: Up to 18 guests\nMeasures: Four 100 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Four beer samples, seasonal food pairings and tasting notes\nAllergen information: Gluten, milk, wheat and tree nuts may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-6",
+      "name": "Belgian Beer & Artisan Cheese",
+      "category": "Expert-Led",
+      "description": "Discover five distinctive Belgian beer styles paired with carefully selected artisan cheeses, from soft and creamy varieties to mature, intensely flavoured selections.",
+      "date": "Fri 8 Jan 2027",
+      "time": "19:30",
+      "duration": "2h 15m",
+      "price": 48.0,
+      "booked": 7,
+      "capacity": 20,
+      "about": "Belgian brewing traditions are celebrated for their expressive yeast character, distinctive fermentation methods and wide variety of beer styles.\nThis guided session explores five representative examples, including a refreshing witbier, a traditional saison, a fruity dubbel and a complex tripel. The tasting illustrates how fermentation aromas can introduce notes of citrus, pepper, banana, clove and dried fruit without the need for additional flavourings.\nEach beer is paired with an artisan cheese selected to highlight the interaction between acidity, carbonation, salt, fat and aromatic complexity.",
+      "programme": "19:30 — Welcome & Belgian Brewing Introduction\nOverview of Belgian beer traditions, fermentation techniques and yeast-derived aromas.\n19:45 — Brabant White\nBelgian Witbier · 4.9% ABV — paired with Fresh Goat's Cheese & Herb Crackers.\nSoft wheat character, coriander and orange peel aromas.\n20:05 — Golden Farmhouse Saison\nBelgian Saison · 5.8% ABV — paired with Ash-Coated Soft Cheese.\nA dry, lively beer with peppery yeast notes and refreshing carbonation.\n20:30 — Abbey Amber Dubbel\nBelgian Dubbel · 6.8% ABV — paired with Mature Gouda.\nDeep amber colour with caramel, raisin and dark fruit flavours.\n20:55 — Belgian Tripel Reserve\nBelgian Tripel · 8.0% ABV — paired with Aged Comté.\nComplex fruity and spicy aromas supported by a light golden malt profile.\n21:20 — Dark Abbey Quadrupel\nBelgian Quadrupel · 9.5% ABV — paired with Blue Cheese & Fig Compote.\nA rich, full-bodied beer featuring dark fruit, caramel and warming spice.\n21:40 — Cheese Pairing Review\nGuests discuss which cheese combinations provided the strongest contrast or complement.\n21:45 — Session Ends",
+      "information": "Host: International Beer Specialist\nLocation: Private Dining Area\nGroup size: Up to 20 guests\nMeasures: Five 90 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Five beer samples, five cheese pairings and tasting notes\nAllergen information: Gluten, milk and wheat may be present",
+      "location": "Private Dining Area"
+    },
+    {
+      "id": "events-7",
+      "name": "The Cider & Cheese Table",
+      "category": "Food Pairing",
+      "description": "A relaxed tasting of four contrasting ciders with British artisan cheeses, exploring the balance between acidity, sweetness, salt and texture.",
+      "date": "Fri 15 Jan 2027",
+      "time": "18:30",
+      "duration": "1h 45m",
+      "price": 36.0,
+      "booked": 10,
+      "capacity": 16,
+      "about": "Cider and cheese share a long history within British food culture, particularly in regions where orchards and dairy farming developed alongside one another.\nThis approachable tasting presents four different cider styles, each paired with a cheese chosen to demonstrate a particular flavour relationship. Guests discover how crisp acidity cuts through richness, how sweetness can soften salty flavours and how tannic farmhouse ciders complement mature cheeses.\nThe session takes place in a relaxed, seated format, with guided introductions followed by time to compare the pairings independently.",
+      "programme": "18:30 — Welcome & Introduction\nOverview of the evening's ciders, cheeses and pairing principles.\n18:45 — Crisp Orchard Dry Cider\nDry Sparkling Cider · 5.0% ABV — paired with Somerset Brie.\nBright acidity and fine carbonation provide a refreshing contrast to the cheese's creamy texture.\n19:05 — Golden Harvest Medium Cider\nMedium Cider · 4.5% ABV — paired with Mature Red Leicester.\nRounded apple sweetness complements the cheese's nutty, savoury character.\n19:25 — Heritage Farmhouse Cider\nTraditional Still Cider · 6.0% ABV — paired with Aged Farmhouse Cheddar.\nFirm tannins and mature apple notes stand up to the cheese's concentrated flavour.\n19:50 — Orchard Dessert Cider\nSweet Cider · 5.5% ABV — paired with Stilton & Fig Chutney.\nFruit sweetness creates a contrast with the cheese's distinctive saltiness.\n20:10 — Closing Discussion\nReview of the four pairings, with a focus on acidity, sweetness and texture.\n20:15 — Session Ends",
+      "information": "Host: Cider & Food Pairing Specialist\nLocation: Private Tasting Room\nGroup size: Up to 16 guests\nMeasures: Four 100 ml cider samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Four ciders, four cheese portions, crackers and accompaniments\nAllergen information: Milk, gluten and sulphites may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-8",
+      "name": "Beyond the Label: Blind Beer Tasting",
+      "category": "Interactive",
+      "description": "Test your senses with six unlabelled beer samples and discover how appearance, aroma and flavour influence your perception of different beer styles.",
+      "date": "Sat 23 Jan 2027",
+      "time": "19:00",
+      "duration": "2h 30m",
+      "price": 44.0,
+      "booked": 8,
+      "capacity": 18,
+      "about": "Can you recognise a beer style without seeing its label? This interactive tasting removes familiar branding and product descriptions, encouraging guests to rely on their own observations rather than expectations.\nSix beers are served in numbered glasses, with their identities initially concealed. Participants examine appearance, aroma, sweetness, bitterness and mouthfeel before recording their impressions on individual tasting sheets.\nThe experience combines structured sensory exercises with a light-hearted identification challenge. After each tasting round, the host reveals the style and explains the characteristics that provide clues to its identity.\nThe evening finishes with a complete reveal, a review of common misconceptions and an opportunity to revisit selected flavour profiles.",
+      "programme": "19:00 — Welcome & Blind Tasting Rules\nIntroduction to the sensory challenge, tasting sheets and evaluation criteria.\n19:15 — Round One: Appearance & Aroma\nSample A — Unidentified Beer\nGuests examine colour, clarity, foam retention and aroma before recording their first impressions.\n19:30 — First Reveal & Discussion\nSample A revealed: German-Style Helles · 4.9% ABV.\nThe host explains the style's delicate malt character and restrained hop profile.\n19:45 — Round Two: Bitterness & Balance\nSamples B and C — Unidentified Beers\nGuests compare bitterness, sweetness and carbonation without knowing the styles.\n20:05 — Second Reveal\nSample B: English Best Bitter · 4.3% ABV.\nSample C: American Pale Ale · 5.4% ABV.\nDiscussion of traditional and modern hop characteristics.\n20:20 — Palate Break\nWater, plain crackers and unsalted bread are provided.\n20:30 — Round Three: Texture & Roasted Flavours\nSamples D and E — Unidentified Beers\nGuests identify differences in body, roasted malt intensity and finish.\n20:50 — Third Reveal\nSample D: London Porter · 5.2% ABV.\nSample E: Dry Irish Stout · 4.2% ABV.\nComparison of roasted malt, texture and perceived bitterness.\n21:05 — Final Challenge: The Unexpected Style\nSample F — Unidentified Beer\nA final sample is presented without visual or descriptive clues beyond the contents of the glass.\n21:20 — Final Reveal & Results\nSample F: Belgian Saison · 6.0% ABV.\nThe host explains its dry finish, lively carbonation and characteristic yeast-derived aromas.\n21:30 — Session Ends",
+      "information": "Host: Beer Sensory Specialist\nLocation: Private Tasting Room\nGroup size: Up to 18 guests\nMeasures: Six 100 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Six blind tasting samples, sensory evaluation sheets, water and palate cleansers\nAllergen information: Gluten and wheat may be present\nExperience level: Suitable for beginners and enthusiasts",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-9",
+      "name": "The Scottish Ale Experience",
+      "category": "Guided",
+      "description": "Discover the character of traditional Scottish brewing through five distinctive ales, accompanied by hearty regional food pairings.",
+      "date": "Fri 5 Feb 2027",
+      "time": "19:00",
+      "duration": "2h 15m",
+      "price": 46.0,
+      "booked": 9,
+      "capacity": 22,
+      "about": "Scotland has a rich brewing history shaped by local ingredients, traditional fermentation methods and a preference for balanced, malt-forward ales. This evening introduces guests to five representative styles, from refreshing Scottish golden ale to a full-bodied wee heavy.\nThe tasting explores how different malt combinations create flavours ranging from fresh bread and biscuit to toasted nuts, caramel and dried fruit. Guests will also discover the differences between Scottish light, heavy and strong ales, including how strength influences body and flavour intensity.\nEach beer is accompanied by a carefully selected Scottish-inspired food pairing. The host explains the connection between regional ingredients and brewing traditions, while demonstrating how savoury dishes, aged cheeses and rich desserts complement malt-driven beers.",
+      "programme": "19:00 — Welcome & Scottish Brewing Heritage\nIntroduction to traditional Scottish beer classifications, malt selection and regional brewing history.\n19:15 — Highland Golden Ale\nScottish Golden Ale · 4.2% ABV — paired with Smoked Salmon Oatcakes.\nA light golden ale with subtle biscuit malt, delicate floral notes and a clean finish.\n19:35 — Edinburgh Amber Heavy\nScottish Heavy · 4.5% ABV — paired with Mini Haggis Bonbons & Whisky-Free Pepper Sauce.\nA balanced amber ale offering toasted malt, caramel and a restrained hop character.\n20:00 — Caledonian Red Ale\nScottish Red Ale · 5.0% ABV — paired with Mature Scottish Cheddar & Onion Chutney.\nRich amber colour with toasted bread, gentle caramel and subtle nutty undertones.\n20:25 — Northern Smoke Porter\nSmoked Porter · 5.8% ABV — paired with Smoked Beef Brisket Bites.\nRoasted malt and light smoke flavours complement the slow-cooked beef.\n20:50 — Highland Wee Heavy Reserve\nScotch Ale / Wee Heavy · 8.0% ABV — paired with Sticky Toffee Pudding Bites.\nA rich malt-forward beer with toffee, dried fruit and a warming finish.\n21:10 — Closing Discussion\nReview of the relationship between malt intensity, beer strength and traditional Scottish food pairings.\n21:15 — Session Ends",
+      "information": "Host: British Beer Heritage Specialist\nLocation: Private Tasting Room\nGroup size: Up to 22 guests\nMeasures: Five 100 ml beer samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Five beer samples, five food pairings, water and tasting notes\nAllergen information: Gluten, milk, fish, oats and eggs may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-10",
+      "name": "Beer & Chocolate: Unexpected Harmony",
+      "category": "Food Pairing",
+      "description": "Four carefully selected beers meet artisan chocolates in an evening dedicated to sweetness, bitterness and rich roasted flavours.",
+      "date": "Sat 13 Feb 2027",
+      "time": "19:30",
+      "duration": "1h 45m",
+      "price": 38.0,
+      "booked": 14,
+      "capacity": 20,
+      "about": "Beer and chocolate share more flavour characteristics than many people expect. Roasted malt can create aromas of cocoa, coffee, caramel and toasted nuts, while certain beer styles introduce complementary fruit or spice characteristics.\nThis guided session explores four different combinations, demonstrating how chocolate's cocoa percentage, sweetness and texture influence the taste of the accompanying beer.\nGuests will sample chocolates made with different cocoa contents, comparing how bitterness, sweetness and acidity interact with beer. The host also explains why some combinations enhance flavour while others create noticeable contrasts.\nThe evening is designed as a relaxed introduction to dessert pairings, with opportunities to discuss personal preferences and explore different tasting approaches.",
+      "programme": "19:30 — Welcome & Chocolate Tasting Introduction\nExplanation of cocoa percentages, chocolate texture and the relationship between sweetness and beer bitterness.\n19:45 — Belgian Wheat Beer & White Chocolate\nBeer: Belgian Witbier · 4.8% ABV\nPairing: White Chocolate with Orange Zest.\nGentle citrus aromas and lively carbonation balance the chocolate's creamy sweetness.\n20:05 — Brown Ale & Milk Chocolate\nBeer: English Brown Ale · 4.7% ABV\nPairing: Milk Chocolate Hazelnut Praline.\nToasted malt and nutty flavours mirror the chocolate filling.\n20:25 — Fruit Beer & Dark Chocolate\nBeer: Belgian Kriek · 5.0% ABV\nPairing: 70% Dark Chocolate with Cherry Ganache.\nCherry acidity and fruit sweetness create a contrast with the cocoa's bitterness.\n20:50 — Imperial Stout & Single-Origin Chocolate\nBeer: Imperial Stout · 8.0% ABV\nPairing: 80% Dark Chocolate Truffle.\nIntense roasted malt, espresso and cocoa notes reinforce the chocolate's deep flavour.\n21:10 — Final Pairing Review\nDiscussion of complementary and contrasting flavour combinations.\n21:15 — Session Ends",
+      "information": "Host: Beer & Chocolate Pairing Specialist\nLocation: Private Dining Area\nGroup size: Up to 20 guests\nMeasures: Four 100 ml beer samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Four beer samples, artisan chocolate selection and tasting notes\nAllergen information: Gluten, milk, soy and tree nuts may be present",
+      "location": "Private Dining Area"
+    },
+    {
+      "id": "events-11",
+      "name": "The Art of Lager",
+      "category": "Guided",
+      "description": "Explore six lager styles from across Europe and discover how fermentation, malt selection and traditional brewing methods create surprisingly different results.",
+      "date": "Fri 19 Feb 2027",
+      "time": "18:30",
+      "duration": "2h 30m",
+      "price": 43.0,
+      "booked": 8,
+      "capacity": 24,
+      "about": "Lager is often associated with light, refreshing beer, but the category includes a remarkably broad range of styles, colours and flavour profiles.\nThis guided tasting introduces six contrasting lagers, beginning with delicate pale examples before progressing through fuller-bodied amber and dark varieties. Guests will learn how bottom fermentation, cold conditioning, hop selection and malt kilning contribute to the distinctive characteristics of each beer.\nThe session examines differences in carbonation, sweetness, bitterness and mouthfeel, with particular attention to the subtle flavours that distinguish traditional European lager styles.\nSmall food pairings accompany the tasting, demonstrating how lager's clean finish and varying levels of malt richness can complement different ingredients.",
+      "programme": "18:30 — Welcome & Lager Fundamentals\nIntroduction to bottom fermentation, cold maturation and traditional European lager production.\n18:45 — Munich Helles\nHelles Lager · 4.9% ABV — paired with Bavarian Pretzel & Mustard Dip.\nSoft bread-like malt flavours, delicate hops and a smooth finish.\n19:05 — Czech Premium Pale Lager\nCzech Pale Lager · 5.0% ABV — paired with Mini Pork Schnitzel Bites.\nRounded malt sweetness, herbal hops and distinctive bitterness.\n19:25 — German Pilsner\nGerman Pils · 4.8% ABV — paired with Lemon & Herb Fish Goujons.\nCrisp, dry and refreshing, with pronounced floral and herbal hop character.\n19:45 — Vienna Lager\nVienna Lager · 5.2% ABV — paired with Smoked Cheese & Rye Crackers.\nAmber colour, toasted bread flavours and balanced bitterness.\n20:05 — Palate Break\nWater and plain crackers are provided before the darker lager styles.\n20:15 — Munich Dunkel\nDark Lager · 5.0% ABV — paired with Roast Beef Crostini.\nRich toasted malt, light chocolate and gentle caramel notes.\n20:35 — Baltic Porter\nBaltic Porter · 7.5% ABV — paired with Dark Chocolate Mousse.\nA smooth, strong dark beer with roasted malt, cocoa and dried fruit characteristics.\n20:55 — Lager Style Comparison\nGuests revisit the differences between light, amber and dark lagers.\n21:00 — Session Ends",
+      "information": "Host: European Beer Specialist\nLocation: Private Tasting Room\nGroup size: Up to 24 guests\nMeasures: Six 100 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Six beer samples, food pairings and style comparison sheets\nAllergen information: Gluten, milk, eggs, fish and mustard may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-12",
+      "name": "A Taste of the West Country",
+      "category": "Regional",
+      "description": "Experience the cider traditions of Somerset, Devon and Herefordshire through a selection of farmhouse ciders and regional food specialities.",
+      "date": "Sat 27 Feb 2027",
+      "time": "19:00",
+      "duration": "2h",
+      "price": 41.0,
+      "booked": 6,
+      "capacity": 18,
+      "about": "The West Country is closely associated with traditional British cider-making, where bittersweet and bittersharp apple varieties produce drinks with distinctive tannins, acidity and complex orchard aromas.\nThis tasting explores how regional traditions, apple selection and fermentation methods contribute to different cider profiles. Guests will compare sparkling and still examples, from approachable medium-dry blends to more structured farmhouse ciders.\nFood pairings draw inspiration from regional British cuisine, including mature cheeses, pork dishes and traditional savoury pastries. The host explains how cider's acidity and tannins can balance rich ingredients while highlighting local food traditions.",
+      "programme": "19:00 — Welcome to the West Country\nIntroduction to traditional cider apples, orchard management and farmhouse cider-making.\n19:20 — Somerset Orchard Gold\nMedium-Dry Sparkling Cider · 5.0% ABV — paired with Somerset Cheddar & Apple Chutney.\nFresh orchard fruit, gentle tannins and balanced acidity.\n19:45 — Devon Farmhouse Dry\nStill Dry Cider · 6.4% ABV — paired with Pork & Sage Sausage Rolls.\nEarthy apple aromas, noticeable tannins and a dry finish.\n20:10 — Herefordshire Heritage Blend\nTraditional Medium Cider · 5.8% ABV — paired with Chicken & Leek Mini Pies.\nA rounded cider offering baked apple, subtle spice and moderate acidity.\n20:35 — Somerset Single Orchard Reserve\nStill Dry Cider · 6.8% ABV — paired with Mature Blue Cheese & Walnut Bread.\nA structured, tannic cider featuring mature apple character and an extended finish.\n20:55 — Regional Comparison & Questions\n21:00 — Session Ends",
+      "information": "Host: British Cider Heritage Specialist\nLocation: Private Tasting Room\nGroup size: Up to 18 guests\nMeasures: Four 125 ml cider samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Four cider samples, regional food pairings and tasting notes\nAllergen information: Sulphites, gluten, milk, eggs and tree nuts may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-13",
+      "name": "The Craft Beer Discovery Flight",
+      "category": "Beginner Friendly",
+      "description": "An approachable introduction to five popular craft beer styles, with simple tasting exercises and complementary savoury snacks.",
+      "date": "Fri 5 Mar 2027",
+      "time": "19:30",
+      "duration": "1h 45m",
+      "price": 32.0,
+      "booked": 16,
+      "capacity": 24,
+      "about": "Craft beer offers an enormous variety of colours, aromas and flavour profiles, but understanding the differences between styles does not need to be complicated.\nThis introductory session guides guests through five accessible beer styles, explaining the fundamentals of malt, hops, yeast and fermentation using straightforward examples.\nEach tasting focuses on one key characteristic, such as bitterness, sweetness, aroma intensity or body. Guests are encouraged to observe the appearance of each beer, identify familiar flavour notes and compare their impressions with the host's explanations.\nThe relaxed format is particularly suitable for visitors attending their first guided beer tasting.",
+      "programme": "19:30 — Welcome & How to Taste Beer\nIntroduction to tasting glasses, aroma evaluation and the basic sensory characteristics of beer.\n19:45 — Golden Session Ale\nBlonde Ale · 4.2% ABV — paired with Salted Pretzel Bites.\nA light, balanced ale with soft malt sweetness and gentle hop character.\n20:00 — Coastal Pale Ale\nAmerican Pale Ale · 5.0% ABV — paired with Mini Chicken Sliders.\nCitrus and floral hop aromas with moderate bitterness.\n20:15 — Copper Amber Ale\nAmerican Amber Ale · 5.2% ABV — paired with Mature Cheddar Cubes.\nToasted malt, light caramel and balanced hop bitterness.\n20:30 — Wheatfield Hefeweizen\nGerman Wheat Beer · 5.1% ABV — paired with Soft Pretzel & Cream Cheese.\nBanana and clove aromas created during fermentation.\n20:45 — Riverside Dry Stout\nIrish-Style Dry Stout · 4.3% ABV — paired with Dark Chocolate Squares.\nRoasted grain, coffee and cocoa flavours with a dry finish.\n21:00 — Favourite Style Discussion\nGuests compare their tasting impressions and learn how to recognise their preferred beer styles.\n21:15 — Session Ends",
+      "information": "Host: Resident Beer Guide\nLocation: Private Tasting Room\nGroup size: Up to 24 guests\nMeasures: Five 100 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Five beer samples, small snacks and introductory tasting cards\nExperience level: Beginner\nAllergen information: Gluten, wheat, milk and sesame may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-14",
+      "name": "Barley, Oak & Time",
+      "category": "Premium",
+      "description": "A specialist session exploring four complex beers influenced by extended maturation, oak contact and traditional strong ale brewing.",
+      "date": "Sat 13 Mar 2027",
+      "time": "19:00",
+      "duration": "2h 15m",
+      "price": 65.0,
+      "booked": 5,
+      "capacity": 14,
+      "about": "Some beer styles are designed to develop richer and more complex characteristics through extended maturation. Changes in malt expression, oxidation and storage conditions can produce aromas reminiscent of dried fruit, caramel, nuts and sherry.\nThis specialist tasting introduces four strong and aged beer styles, examining how maturation influences aroma, flavour and mouthfeel.\nGuests learn about cellar storage, oak contact and the differences between fresh and mature beer profiles. The session includes a carefully structured tasting sequence with small samples of higher-strength beers, allowing participants to focus on sensory evaluation.\nSelected cheese and dessert pairings accompany the beers, providing opportunities to explore the relationship between concentrated malt flavours and rich food.",
+      "programme": "19:00 — Welcome & Beer Maturation Fundamentals\nIntroduction to ageing, oxidation, oak contact and appropriate storage conditions.\n19:20 — Heritage Old Ale\nEnglish Old Ale · 7.2% ABV — paired with Aged Cheddar & Fig Chutney.\nRich malt sweetness, dried fruit and gentle oxidative notes.\n19:45 — Cellar Selection Barleywine\nEnglish Barleywine · 9.0% ABV — paired with Stilton & Walnut Crackers.\nIntense caramel, dark fruit and warming malt character.\n20:15 — Oak-Matured Imperial Stout\nOak-Aged Imperial Stout · 10.0% ABV — paired with Dark Chocolate Ganache.\nRoasted cocoa, vanilla-like oak notes and a dense, smooth texture.\n20:45 — Vintage Strong Ale Reserve\nStrong Ale · 8.5% ABV — paired with Sticky Date Pudding Bites.\nToffee, raisin and subtle nutty aromas influenced by maturation.\n21:10 — Guided Maturation Discussion\nReview of how age, oxygen exposure and oak influence different beer styles.\n21:15 — Session Ends",
+      "information": "Host: Senior Beer & Cellaring Specialist\nLocation: Private Dining Area\nGroup size: Up to 14 guests\nMeasures: Four 75 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Four specialist beer samples, four food pairings and technical tasting notes\nExperience level: Intermediate to advanced\nAllergen information: Gluten, milk, eggs and tree nuts may be present",
+      "location": "Private Dining Area"
+    },
+    {
+      "id": "events-15",
+      "name": "Spring Orchard: Cider & Seasonal Bites",
+      "category": "Seasonal",
+      "description": "Celebrate the arrival of spring with five fresh and fruit-forward cider styles paired with light seasonal dishes.",
+      "date": "Fri 26 Mar 2027",
+      "time": "18:30",
+      "duration": "2h",
+      "price": 43.0,
+      "booked": 4,
+      "capacity": 20,
+      "about": "Spring provides an opportunity to explore cider through lighter, fresher flavour profiles that complement seasonal British ingredients.\nThis guided session introduces five contrasting ciders and perries, focusing on acidity, carbonation, fruit character and sweetness. Guests will discover how different fermentation approaches influence freshness and aroma, while comparing classic apple-based ciders with a traditional pear-based perry.\nEach tasting is accompanied by a small seasonal dish designed to highlight the drink's defining characteristics. The programme moves from crisp, dry styles towards richer, fruit-forward examples.\nThe evening is suitable for both experienced cider enthusiasts and visitors looking for a relaxed introduction to the category.",
+      "programme": "18:30 — Welcome & Seasonal Cider Introduction\nOverview of cider production, orchard varieties and the relationship between acidity and food pairing.\n18:45 — Spring Blossom Dry Cider\nDry Sparkling Cider · 4.8% ABV — paired with Asparagus & Lemon Tartlets.\nBright apple acidity and fine carbonation complement the fresh vegetables.\n19:05 — English Orchard Medium Cider\nMedium Cider · 4.5% ABV — paired with Honey-Glazed Chicken Skewers.\nRounded apple sweetness balances the savoury glaze.\n19:25 — Herefordshire Perry\nTraditional Perry · 5.2% ABV — paired with Goat's Cheese & Pear Crostini.\nDelicate pear aromas and a refreshing finish complement the creamy cheese.\n19:50 — Rosé Apple Cider\nFruit-Forward Cider · 4.0% ABV — paired with Strawberry & Brie Tartlets.\nFresh berry and apple characteristics create a contrast with the soft cheese.\n20:10 — Farmhouse Orchard Reserve\nMedium-Dry Still Cider · 6.0% ABV — paired with Pork & Apple Mini Pies.\nMature orchard flavours and gentle tannins complement the savoury pastry.\n20:25 — Final Tasting Notes & Questions\n20:30 — Session Ends",
+      "information": "Host: Cider Tasting Specialist\nLocation: Private Tasting Room\nGroup size: Up to 20 guests\nMeasures: Five 100 ml samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Five cider and perry samples, seasonal food pairings and tasting notes\nAllergen information: Sulphites, gluten, milk and eggs may be present",
+      "location": "Private Tasting Room"
+    },
+    {
+      "id": "events-16",
+      "name": "The Ultimate Beer Style Challenge",
+      "category": "Interactive",
+      "description": "A structured beer-tasting challenge featuring six contrasting styles, sensory exercises and guided comparisons of aroma, bitterness, sweetness and body.",
+      "date": "Sat 10 Apr 2027",
+      "time": "18:00",
+      "duration": "2h 45m",
+      "price": 49.0,
+      "booked": 3,
+      "capacity": 18,
+      "about": "Recognising beer styles involves more than identifying colour or alcohol strength. Aroma, carbonation, bitterness, malt sweetness and mouthfeel all provide clues about how a beer was produced.\nThis interactive workshop combines guided tasting with practical sensory exercises. Guests examine six beers representing different brewing traditions, using structured tasting sheets to evaluate each sample.\nThe session includes comparative tastings, aroma identification exercises and short group discussions. Participants are encouraged to identify beer characteristics before the host reveals the style and explains its defining features.\nUnlike a conventional tasting, the evening focuses on developing practical sensory skills through direct comparison and observation.",
+      "programme": "18:00 — Welcome & Sensory Evaluation Introduction\nExplanation of aroma, flavour, body, carbonation and tasting-sheet scoring.\n18:15 — Exercise One: Colour & Clarity\nBeer A: German Helles · 4.8% ABV\nBeer B: English Amber Ale · 4.7% ABV\nGuests compare colour, clarity and foam before evaluating aroma and malt character.\n18:40 — Exercise Two: Hop Bitterness\nBeer C: English Golden Ale · 4.2% ABV\nBeer D: West Coast IPA · 6.5% ABV\nA comparison of hop intensity, perceived bitterness and the relationship between malt and hops.\n19:05 — Aroma Identification Workshop\nGuests examine prepared aroma samples representing citrus, floral, herbal, roasted and fruity characteristics.\n19:25 — Palate Break\nWater and neutral crackers are provided.\n19:35 — Exercise Three: Yeast & Fermentation\nBeer E: Belgian Saison · 5.8% ABV\nThe host explains how fermentation can produce peppery, fruity and other distinctive aroma characteristics.\n19:55 — Exercise Four: Roasted Malt\nBeer F: Oatmeal Stout · 5.2% ABV\nGuests identify roasted grain, cocoa, coffee and differences in mouthfeel.\n20:15 — Final Sensory Challenge\nParticipants complete a short tasting exercise, matching flavour descriptions with the six previously sampled beers.\n20:35 — Results & Expert Discussion\nReview of the tasting sheets, style identification clues and common sensory misconceptions.\n20:45 — Session Ends",
+      "information": "Host: Beer Sensory Specialist\nLocation: Private Tasting Room\nGroup size: Up to 18 guests\nMeasures: Six 100 ml beer samples\nAge: 18+ · Photo ID required\nDress code: Smart casual\nIncluded: Six beer samples, aroma-reference materials, tasting sheets, water and palate cleansers\nExperience level: All levels\nAllergen information: Gluten, barley, wheat and oats may be present",
+      "location": "Private Tasting Room"
+    }
+  ]
+}

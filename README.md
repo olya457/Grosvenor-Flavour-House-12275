@@ -1,97 +1,80 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Grosvenor Casino · Flavour House
 
-# Getting Started
+React Native 0.86, TypeScript, React Navigation native stack and bottom tabs. All photography is bundled from `src/assets`.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Run
 
-## Step 1: Start Metro
-
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
-
-To start the Metro dev server, run the following command from the root of your React Native project:
+Use Node 22.11 or newer, Xcode for iOS, and JDK 17 plus Android SDK for Android.
 
 ```sh
-# Using npm
+npm install
 npm start
-
-# OR using Yarn
-yarn start
 ```
 
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
+In a second terminal:
 
 ```sh
-# Using npm
+npm run ios
 npm run android
-
-# OR using Yarn
-yarn android
 ```
 
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Install iOS dependencies after changing native packages:
 
 ```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
+cd ios
 bundle exec pod install
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+The repository's Gemfile.lock uses Bundler 4.0.2 and needs a compatible Ruby installation. CocoaPods 1.16.2 can also run `pod install` directly.
+
+For Android environments where Gradle cannot find Node, set `NODE_BINARY` to the absolute path returned by `command -v node`. Set `ANDROID_HOME` to your SDK directory.
+
+## Implemented
+
+- Four-second local WebView loading animation, branded background, three onboarding pages and persisted onboarding completion.
+- Events, date/category filters, full programmes, guest counters and seat preferences.
+- Collection with 28 supplied beer profiles and 35 snacks, search, style filters, sorting and empty states.
+- Persistent favourites and personal tasting notes, initially empty.
+- Two- or three-beer comparisons, SVG radar chart, numeric measures and computed differences. Selections start empty.
+- Sixteen technique guides, including the two introductory guides from the screenshots and fourteen supplied texts.
+- Visitor information, opening-hours switch, expandable FAQs and seven supplied tasting services with selectable packages.
+- Validated local event/service requests, unique device references, request history, sharing and deletion.
+- Native calendar editor on iOS and calendar insert intent on Android. Calendar dates use the venue's Europe/London time zone.
+- AsyncStorage persistence with serialized writes and explicit failure handling.
+- Scrollable layouts, safe-area handling and a single-column collection on narrow screens or with large system text.
+
+## Content and requests
+
+`src/data/catalog.json` contains the supplied catalogue text, not fabricated user activity. Where text and screenshots disagree, the supplied text takes precedence. Illustration-only tasting scores, match percentages, saved items and bookings from the screenshots are not preloaded.
+
+There is no venue API or contact destination in the supplied project. Requests are saved locally for presentation at the Venue Desk; they do not reserve inventory or send messages. The app describes them as requests awaiting venue confirmation. Live reservations, seat holds, payments and remote enquiries require a venue backend.
+
+A few food pairings name drinks outside the supplied beer catalogue. Their names remain visible without inventing profiles. The casino's full opening schedule was not supplied, so that tab directs visitors to reception.
+
+## Structure
+
+- `src/components`: reusable UI, artwork, request forms and SVG icons.
+- `src/screens`: feature screens and detail pages.
+- `src/navigation`: typed root stack and five-tab navigation.
+- `src/store`: persisted user state.
+- `src/data`: supplied content, venue copy and static asset references.
+- `src/theme`: shared colours and styles.
+- `src/utils`: date validation, references and calendar bridge.
+
+## Checks
 
 ```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
+npx tsc --noEmit
+npm test -- --runInBand
+npm run lint
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+## Learning library and adaptive layouts
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+Open **Techniques → Explore Articles & Videos** for six English-language resources from CraftBeer.com, the Brewers Association and Cicerone. Search and combine topic/media filters. Publisher links open externally; unavailable-browser errors offer sharing the link. Videos are not downloaded or embedded.
 
-## Step 3: Modify your app
+The app uses live window dimensions and safe-area insets rather than identifying a phone model. The collection changes between one and four columns; wide layouts use two-column event, service, guide and learning grids. Compact layouts stack measures and comparison cards. Modal sheets are centred and width-limited on large displays. Resizing does not remount navigation, forms or search state. iOS launches through a UIWindowScene-backed SceneDelegate, including the scene lifecycle required by the Duo simulator runtime.
 
-Now that you have successfully run the app, let's make changes!
+Every feature screen has a focus-aware entrance and subtle animated blue/amber background. Onboarding animates between pages. Background loops stop when their screen is unfocused or the app is inactive. Reduce Motion disables movement, including native navigation and sheet transitions.
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+All 49 retained PNG assets have descriptive `flavour-house-*.png` filenames with no casino wording in filenames. The two unused images, the unused starter-screen dependency and duplicate raw catalogue text fields were removed. Supplied brand text inside images was not altered. Source screens contain no comments or demo pages.
