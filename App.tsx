@@ -31,7 +31,7 @@ function Content() {
           justifyContent: 'center',
         }}
       >
-        <ActivityIndicator color={colors.blue} />
+        <ActivityIndicator color={colors.primary} />
       </View>
     );
   return store.onboarded ? <AppNavigator /> : <Onboarding />;

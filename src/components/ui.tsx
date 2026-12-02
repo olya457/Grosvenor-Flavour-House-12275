@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  ImageBackground,
   Pressable,
   ScrollView,
   StyleProp,
@@ -16,7 +15,6 @@ import LinearGradient from './Gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useIsFocused, useNavigation } from '@react-navigation/native';
 import { colors, styles as s } from '../theme';
-import { images } from '../data/images';
 import { Icon, IconName } from './Icon';
 import { Navigation } from '../navigation/types';
 import { useLayout } from '../hooks/useLayout';
@@ -32,10 +30,7 @@ export function Screen({
   const { insets, padding, contentWidth } = useLayout();
   const focused = useIsFocused();
   return (
-    <ImageBackground
-      source={images['flavour-house-background']}
-      style={s.screen}
-    >
+    <View style={s.screen}>
       <AromaGlow active={focused} />
       <View style={{ height: insets.top }} />
       <ScrollView
@@ -78,7 +73,7 @@ export function Screen({
           </View>
         </View>
       )}
-    </ImageBackground>
+    </View>
   );
 }
 export function Card({
@@ -89,7 +84,7 @@ export function Card({
   style?: StyleProp<ViewStyle>;
 }) {
   return (
-    <LinearGradient colors={['#1b1d25', '#0d0f17']} style={[s.card, style]}>
+    <LinearGradient colors={['#204a34', '#143322']} style={[s.card, style]}>
       {children}
     </LinearGradient>
   );
@@ -119,7 +114,7 @@ export function Button({
       })}
     >
       <LinearGradient
-        colors={secondary ? ['#242836', '#171b28'] : ['#5189ff', '#2451e9']}
+        colors={secondary ? ['#31563e', '#23432f'] : ['#287c4c', '#1c613c']}
         style={[
           u.button,
           !secondary && u.glow,
@@ -218,7 +213,7 @@ export function Segments({
           <LinearGradient
             colors={
               value === i
-                ? ['#5289ff', '#2554e9']
+                ? ['#287c4c', '#1c613c']
                 : ['transparent', 'transparent']
             }
             style={[u.segment, value === i && u.glow]}
@@ -264,7 +259,7 @@ export function Chips({
         >
           <Text
             style={{
-              color: value === item ? colors.background : '#bfc3d1',
+              color: value === item ? colors.background : '#d0ddcb',
               fontSize: 13,
               fontWeight: '600',
             }}
@@ -278,7 +273,7 @@ export function Chips({
 }
 export function Badge({
   text,
-  color = colors.blue,
+  color = colors.primary,
 }: {
   text: string;
   color?: string;
@@ -351,7 +346,7 @@ export function Empty({
       ]}
     >
       <View style={u.emptyIcon}>
-        <Icon name="search" color={colors.lightBlue} />
+        <Icon name="search" color={colors.accent} />
       </View>
       <Text style={s.h3}>{title}</Text>
       <Text style={[s.body, { textAlign: 'center' }]}>{text}</Text>
@@ -362,7 +357,7 @@ export function Empty({
 export function Bar({
   value,
   max = 10,
-  color = colors.blue,
+  color = colors.accent,
 }: {
   value: number;
   max?: number;
@@ -457,7 +452,7 @@ export function Sheet({
           style={StyleSheet.absoluteFill}
         />
         <LinearGradient
-          colors={['#1a2038', '#0b0f1d']}
+          colors={['#254c36', '#102e20']}
           style={{
             maxHeight: '92%',
             width: '100%',
@@ -478,7 +473,7 @@ export function Sheet({
               style={{
                 width: 40,
                 height: 5,
-                backgroundColor: '#626778',
+                backgroundColor: '#93ad98',
                 borderRadius: 4,
                 alignSelf: 'center',
               }}
@@ -509,7 +504,7 @@ const u = StyleSheet.create({
     textAlign: 'center',
   },
   glow: {
-    shadowColor: '#376aff',
+    shadowColor: '#5ca36d',
     shadowOpacity: 0.4,
     shadowRadius: 13,
     shadowOffset: { width: 0, height: 6 },
@@ -521,7 +516,7 @@ const u = StyleSheet.create({
     borderRadius: 24,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: '#1b2035aa',
+    backgroundColor: '#1c422faa',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -552,7 +547,7 @@ const u = StyleSheet.create({
     width: 56,
     height: 56,
     borderRadius: 30,
-    backgroundColor: '#1b2948',
+    backgroundColor: '#254f36',
     alignItems: 'center',
     justifyContent: 'center',
   },

@@ -19,7 +19,7 @@ export const requirements = [
   ],
   [
     'Accessible venue',
-    'Step-free access and lift to the Flavour House on Level 1.',
+    'Step-free access and lift to the AmberFlavourHouse on Level 1.',
   ],
 ];
 export const visiting = [
@@ -43,7 +43,7 @@ export const visiting = [
 export const faqs = [
   [
     'Do I need to be a member to visit?',
-    'No membership is needed for the Flavour House. Entry to the venue requires valid photo ID and all guests must be 18 or over.',
+    'No membership is needed for the AmberFlavourHouse. Entry to the venue requires valid photo ID and all guests must be 18 or over.',
   ],
   [
     'Can I attend if I don’t drink alcohol?',

@@ -1,4 +1,4 @@
-package com.coin.strike.grosvenor.flavour.house
+package com.coin.strike.amber.flavour.house
 
 import android.app.Application
 import com.facebook.react.PackageList

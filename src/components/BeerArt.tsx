@@ -20,7 +20,7 @@ export function BeerArt({
     />
   ) : (
     <LinearGradient
-      colors={['#152044', '#0b1020']}
+      colors={['#254f36', '#102e20']}
       style={{
         height,
         borderRadius: 15,

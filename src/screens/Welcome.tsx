@@ -1,7 +1,6 @@
 import { Reveal, AromaGlow } from '../components/Motion';
 import React, { useEffect, useRef, useState } from 'react';
 import {
-  Image,
   ImageBackground,
   Pressable,
   ScrollView,
@@ -31,32 +30,22 @@ export function Loader({ onFinish }: { onFinish: () => void }) {
   });
   return (
     <ImageBackground
-      source={images['flavour-house-entrance']}
+      source={images['amber-loading']}
       style={[s.screen, s.center]}
     >
       <View
-        style={{ position: 'absolute', inset: 0, backgroundColor: '#05081750' }}
+        style={{ position: 'absolute', inset: 0, backgroundColor: '#09241788' }}
       />
       <View style={{ alignItems: 'center', width: '100%', padding: 20 }}>
-        <Image
-          source={images['flavour-house-logo']}
-          style={{ width: 150, height: 156, resizeMode: 'contain' }}
-        />
         <Text
+          adjustsFontSizeToFit
+          numberOfLines={1}
           style={[
             s.title,
-            { fontSize: 36, textAlign: 'center', marginTop: 18 },
+            { fontSize: 30, textAlign: 'center', marginTop: 18 },
           ]}
         >
-          Grosvenor
-        </Text>
-        <Text
-          style={[
-            s.label,
-            { color: '#c3c4d1', letterSpacing: 5, marginTop: 8 },
-          ]}
-        >
-          Flavour House
+          AmberFlavourHouse
         </Text>
         <View style={{ height: 48, width: 160, marginTop: 24 }}>
           <WebView
@@ -76,7 +65,7 @@ const slides = [
   {
     image: 'flavour-house-entrance',
     title: 'Discover\nexceptional\ntastings.',
-    body: 'Guided sessions, cellar masterclasses and gastronomic evenings — hosted every week at the Flavour House.',
+    body: 'Guided sessions, cellar masterclasses and gastronomic evenings — hosted every week at the AmberFlavourHouse.',
   },
   {
     image: 'flavour-house-onboarding-pairings',
@@ -109,12 +98,12 @@ export function Onboarding() {
     <ImageBackground source={images[slide.image]} style={s.screen}>
       <AromaGlow />
       <LinearGradient
-        colors={['transparent', '#06080f00', '#06080f']}
+        colors={['transparent', '#0b241900', '#0b2419']}
         style={{ position: 'absolute', inset: 0 }}
       />
       {page > 0 && (
         <LinearGradient
-          colors={['#080b17', '#080b17', '#080b1700']}
+          colors={['#102e20', '#102e20', '#102e2000']}
           locations={[0, 0.55, 1]}
           style={{
             position: 'absolute',
@@ -134,7 +123,7 @@ export function Onboarding() {
           right: inset.right + 20,
           padding: 10,
           zIndex: 2,
-          backgroundColor: '#0a0d16',
+          backgroundColor: '#153822',
           borderRadius: 18,
         }}
       >
@@ -166,7 +155,7 @@ export function Onboarding() {
                   height: 8,
                   width: i === page ? 28 : 8,
                   borderRadius: 5,
-                  backgroundColor: i === page ? colors.blue : '#ffffff55',
+                  backgroundColor: i === page ? colors.primary : '#ffffff55',
                 }}
               />
             ))}

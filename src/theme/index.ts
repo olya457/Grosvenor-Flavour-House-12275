@@ -1,12 +1,12 @@
 import { StyleSheet } from 'react-native';
 export const colors = {
-  background: '#06080f',
-  card: '#14161e',
+  background: '#0b2419',
+  card: '#173b2a',
   border: '#ffffff18',
-  text: '#f4f5ff',
-  muted: '#9296a6',
-  blue: '#4c83ff',
-  lightBlue: '#92b3ff',
+  text: '#fff8e8',
+  muted: '#b3c9b7',
+  primary: '#287d4e',
+  accent: '#b5dfa4',
   amber: '#ffb23e',
   purple: '#b58aff',
   green: '#44d27b',
@@ -44,13 +44,13 @@ export const styles = StyleSheet.create({
     color: colors.text,
   },
   h3: { fontSize: 17, fontWeight: '700', color: colors.text },
-  body: { fontSize: 14, lineHeight: 22, color: '#b1b5c4' },
+  body: { fontSize: 14, lineHeight: 22, color: '#d0ddcb' },
   muted: { fontSize: 12, lineHeight: 18, color: colors.muted },
   label: {
     fontSize: 11,
     letterSpacing: 1.4,
     fontWeight: '800',
-    color: colors.lightBlue,
+    color: colors.accent,
   },
   card: {
     borderRadius: 23,
@@ -76,7 +76,7 @@ export const styles = StyleSheet.create({
     padding: 16,
     borderTopWidth: 1,
     borderColor: colors.border,
-    backgroundColor: '#090c17',
+    backgroundColor: '#102e20',
     gap: 10,
   },
   pill: {

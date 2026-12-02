@@ -52,7 +52,7 @@ export function SavedLink() {
             position: 'absolute',
             top: -3,
             right: -2,
-            backgroundColor: colors.blue,
+            backgroundColor: colors.primary,
             borderRadius: 10,
             paddingHorizontal: 5,
           }}
@@ -112,7 +112,7 @@ export function SnackCard({ snack }: { snack: Snack }) {
         <FavouriteButton id={snack.id} />
       </View>
       <View style={s.between}>
-        <Text style={[s.muted, { color: colors.lightBlue, flex: 1 }]}>
+        <Text style={[s.muted, { color: colors.accent, flex: 1 }]}>
           {snack.pairing}
         </Text>
         <Text style={s.h3}>{money(snack.price)}</Text>
@@ -277,7 +277,7 @@ export function Collection({ saved = false }: { saved?: boolean }) {
                       position: 'absolute',
                       left: 6,
                       top: 7,
-                      backgroundColor: '#080b16aa',
+                      backgroundColor: '#102e20aa',
                       borderRadius: 8,
                       padding: 5,
                     }}
@@ -313,7 +313,7 @@ export function Collection({ saved = false }: { saved?: boolean }) {
                       </Text>
                       <Bar
                         value={beer.profile[name as keyof Beer['profile']]}
-                        color={[colors.blue, colors.amber, colors.purple][i]}
+                        color={[colors.accent, colors.amber, colors.purple][i]}
                       />
                     </View>
                   ))}

@@ -12,7 +12,7 @@ import LinearGradient from '../components/Gradient';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useNavigation } from '@react-navigation/native';
 import { events, money } from '../data';
-import { images, imageFor } from '../data/images';
+import { imageFor } from '../data/images';
 import { RootParams, Navigation } from '../navigation/types';
 import { colors, styles as s } from '../theme';
 import {
@@ -44,16 +44,9 @@ export function Events() {
   return (
     <Screen>
       <View style={s.between}>
-        <View style={s.row}>
-          <Image
-            source={images['flavour-house-logo']}
-            style={{ width: 34, height: 36 }}
-          />
-          <View>
-            <Text style={[s.label, { fontSize: 9, color: colors.muted }]}>
-              GROSVENOR
-            </Text>
-            <Text style={s.h3}>Flavour House</Text>
+        <View style={[s.row, s.grow]}>
+          <View style={s.grow}>
+            <Text style={s.h3}>AmberFlavourHouse</Text>
           </View>
         </View>
         <SavedLink />
@@ -80,15 +73,15 @@ export function Events() {
           }}
         >
           <LinearGradient
-            colors={['#080c1120', 'transparent', '#080912']}
+            colors={['#0b241920', 'transparent', '#0b2419']}
             style={{ flex: 1, padding: 16, justifyContent: 'space-between' }}
           >
             <View style={s.between}>
               <View style={s.row}>
                 <Badge text="Featured" />
-                <Badge text={featured.category} color="#10172bdd" />
+                <Badge text={featured.category} color="#153822dd" />
               </View>
-              <Badge text={`£${featured.price}`} color="#090b12cc" />
+              <Badge text={`£${featured.price}`} color="#102e20cc" />
             </View>
             <View style={{ gap: 10 }}>
               <Text style={[s.h2, { fontSize: 24 }]}>{featured.name}</Text>
@@ -124,7 +117,7 @@ export function Events() {
                 borderRadius: 18,
                 minWidth: 58,
                 alignItems: 'center',
-                backgroundColor: date === e.date ? '#244582' : '#11141e',
+                backgroundColor: date === e.date ? '#316447' : '#183b29',
               },
             ]}
           >

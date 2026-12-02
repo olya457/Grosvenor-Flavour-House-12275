@@ -1,5 +1,6 @@
 import { ImageSourcePropType } from 'react-native';
 export const images: Record<string, ImageSourcePropType> = {
+  'amber-loading': require('../assets/amber-loading.png'),
   'The Craft Beer Discovery Flight': require('../assets/flavour-house-the-craft-beer-discovery-flight.png'),
   'Czech Premium Pale Lager': require('../assets/flavour-house-czech-premium-pale-lager.png'),
   'Highland Golden Ale': require('../assets/flavour-house-highland-golden-ale.png'),

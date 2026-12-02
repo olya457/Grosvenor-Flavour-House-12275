@@ -1,4 +1,4 @@
-package com.coin.strike.grosvenor.flavour.house
+package com.coin.strike.amber.flavour.house
 
 import android.os.Bundle
 import com.swmansion.rnscreens.fragment.restoration.RNScreensFragmentFactory

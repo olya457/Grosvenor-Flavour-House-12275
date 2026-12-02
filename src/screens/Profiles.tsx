@@ -94,7 +94,7 @@ export function BeerProfile({
         <View style={s.wrap}>
           {beer.notes.map(n => (
             <Text
-              style={[s.pill, s.muted, { color: colors.lightBlue }]}
+              style={[s.pill, s.muted, { color: colors.accent }]}
               key={n}
             >
               {n}

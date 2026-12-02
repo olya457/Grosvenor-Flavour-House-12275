@@ -1,6 +1,6 @@
 import { AdaptiveRow, ResponsiveGrid } from '../components/Responsive';
 import React, { useState } from 'react';
-import { Image, ImageBackground, Pressable, Text, View } from 'react-native';
+import { ImageBackground, Pressable, Text, View } from 'react-native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useNavigation } from '@react-navigation/native';
 import { services, money } from '../data';
@@ -47,7 +47,7 @@ export function Venue() {
               >
                 <Card>
                   <View style={s.between}>
-                    <Badge text={service.category} color="#080b13" />
+                    <Badge text={service.category} color="#102e20" />
                     <Text style={s.h3}>{service.price}</Text>
                   </View>
                   <View style={s.between}>
@@ -75,18 +75,14 @@ export function Venue() {
         </>
       ) : (
         <>
-          <Card style={{ borderColor: '#799cff33' }}>
+          <Card style={{ borderColor: '#9dc99a55' }}>
             <View style={s.row}>
-              <Image
-                source={images['flavour-house-logo']}
-                style={{ width: 54, height: 56 }}
-              />
               <Text style={[s.h2, s.grow, { fontSize: 21 }]}>
-                Grosvenor Flavour House
+                AmberFlavourHouse
               </Text>
             </View>
             <Text style={s.body}>
-              Grosvenor Flavour House is a renowned venue combining modern elegance,
+              AmberFlavourHouse is a renowned venue combining modern elegance,
               exceptional hospitality and a vibrant atmosphere. With its stylish
               restaurant and bar, the venue offers an inviting setting to
               explore distinctive flavours, discover British beer and cider
@@ -180,7 +176,7 @@ export function Venue() {
             <Text style={s.h3}>Entry Requirements</Text>
             {requirements.map(([title, body]) => (
               <View key={title} style={[s.row, { alignItems: 'flex-start' }]}>
-                <Icon name="check" color={colors.lightBlue} size={18} />
+                <Icon name="check" color={colors.accent} size={18} />
                 <View style={[s.grow, { gap: 4 }]}>
                   <Text style={s.h3}>{title}</Text>
                   <Text style={s.body}>{body}</Text>
@@ -234,11 +230,11 @@ export function Venue() {
           </Card>
           <Card>
             <View style={s.row}>
-              <Icon name="pin" color={colors.lightBlue} />
+              <Icon name="pin" color={colors.accent} />
               <View style={s.grow}>
-                <Text style={s.h3}>Flavour House, Level 1</Text>
+                <Text style={s.h3}>AmberFlavourHouse, Level 1</Text>
                 <Text style={s.body}>
-                  Grosvenor Flavour House · lift or stairs from the main entrance
+                  AmberFlavourHouse · lift or stairs from the main entrance
                 </Text>
               </View>
             </View>
@@ -288,7 +284,7 @@ export function ServiceDetail({
       <Card>
         {service.included.filter(Boolean).map(line => (
           <View key={line} style={s.row}>
-            <Icon name="check" size={18} color={colors.lightBlue} />
+            <Icon name="check" size={18} color={colors.accent} />
             <Text style={[s.body, s.grow]}>{line}</Text>
           </View>
         ))}
@@ -303,8 +299,8 @@ export function ServiceDetail({
         >
           <Card
             style={{
-              borderColor: option === i ? colors.blue : colors.border,
-              backgroundColor: option === i ? '#182751' : undefined,
+              borderColor: option === i ? colors.primary : colors.border,
+              backgroundColor: option === i ? '#285239' : undefined,
             }}
           >
             <View style={s.between}>

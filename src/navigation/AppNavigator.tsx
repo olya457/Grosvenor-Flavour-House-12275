@@ -60,7 +60,7 @@ function TabBar({
       }
     >
       <LinearGradient
-        colors={['#191e2c', '#0e121e']}
+        colors={['#244731', '#112e20']}
         style={{
           flexDirection: rail ? 'column' : 'row',
           alignItems: 'center',
@@ -106,7 +106,7 @@ function TabBar({
               <LinearGradient
                 colors={
                   selected
-                    ? ['#518aff', '#2552ec']
+                    ? ['#287c4c', '#1c613c']
                     : ['transparent', 'transparent']
                 }
                 style={{
@@ -163,7 +163,7 @@ export function AppNavigator() {
           background: colors.background,
           card: colors.card,
           text: colors.text,
-          primary: colors.blue,
+          primary: colors.primary,
           border: colors.border,
         },
       }}

@@ -101,7 +101,7 @@ export function AromaGlow({ active = true }: { active?: boolean }) {
           width: 380,
           height: 380,
           borderRadius: 200,
-          backgroundColor: '#487eff',
+          backgroundColor: '#69aa66',
           opacity: progress.interpolate({
             inputRange: [0, 1],
             outputRange: [0.035, 0.085],

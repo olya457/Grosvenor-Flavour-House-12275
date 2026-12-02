@@ -78,9 +78,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.coin.strike.grosvenor.flavour.house"
+    namespace "com.coin.strike.amber.flavour.house"
     defaultConfig {
-        applicationId "com.coin.strike.grosvenor.flavour.house"
+        applicationId "com.coin.strike.amber.flavour.house"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

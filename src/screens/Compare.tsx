@@ -18,7 +18,7 @@ import {
 } from '../components/ui';
 import { BeerArt } from '../components/BeerArt';
 import { Icon } from '../components/Icon';
-const palette = [colors.blue, colors.amber, colors.purple];
+const palette = [colors.accent, colors.amber, colors.purple];
 const keys = [
   'Bitterness',
   'Sweetness',
@@ -271,7 +271,7 @@ export function Compare() {
             ))}
           </Card>
           {selected.length > 1 && (
-            <Card style={{ borderColor: '#4c83ff55' }}>
+            <Card style={{ borderColor: '#287d4e55' }}>
               <Text style={s.h3}>What's the Difference?</Text>
               <Text style={s.label}>STRENGTH</Text>
               <Text style={s.body}>
@@ -349,7 +349,7 @@ export function Compare() {
                 <Text style={s.muted}>In use</Text>
               ) : (
                 store.comparison[picker ?? 0] === b.id && (
-                  <Icon name="check" color={colors.blue} />
+                  <Icon name="check" color={colors.accent} />
                 )
               )}
             </Pressable>

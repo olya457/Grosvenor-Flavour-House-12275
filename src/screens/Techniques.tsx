@@ -26,7 +26,7 @@ export function GuideArt({
 }) {
   return (
     <LinearGradient
-      colors={['#16275d', '#070b1b']}
+      colors={['#28573c', '#102e20']}
       style={{
         height: large ? 230 : 110,
         width: large ? '100%' : 96,
@@ -40,7 +40,7 @@ export function GuideArt({
           width: large ? 230 : 100,
           borderRadius: 140,
           borderWidth: large ? 24 : 12,
-          borderColor: '#4678ed',
+          borderColor: '#72a77a',
           position: 'absolute',
           right: large ? -25 : -32,
           top: index % 2 ? -30 : 20,
@@ -53,7 +53,7 @@ export function GuideArt({
           width: large ? 116 : 60,
           borderRadius: 65,
           borderWidth: large ? 14 : 8,
-          borderColor: '#7d9cdf80',
+          borderColor: '#9dc99a80',
           position: 'absolute',
           right: large ? 32 : 10,
           top: large ? 95 : 70,
@@ -174,13 +174,13 @@ export function GuideDetail({
             {['See', 'Swirl', 'Sniff', 'Sip', 'Savour'].map(t => (
               <View key={t} style={{ alignItems: 'center', gap: 9 }}>
                 <LinearGradient
-                  colors={['#354d80', '#182032']}
+                  colors={['#3b6b49', '#1d3d2a']}
                   style={{
                     width: 42,
                     height: 42,
                     borderRadius: 25,
                     borderWidth: 1,
-                    borderColor: '#7396d9',
+                    borderColor: '#9dc99a',
                     alignItems: 'center',
                     justifyContent: 'center',
                   }}
@@ -238,7 +238,7 @@ export function GuideDetail({
         </Card>
       ) : (
         !!guide.diagram && (
-          <Card style={{ borderColor: '#4c83ff44' }}>
+          <Card style={{ borderColor: '#287d4e44' }}>
             <Text style={s.body}>{guide.diagram}</Text>
           </Card>
         )

@@ -59,7 +59,7 @@ export function LearningLibrary() {
               <View style={s.between}>
                 <Badge
                   text={resource.kind}
-                  color={resource.kind === 'Video' ? '#6a4ba6' : colors.blue}
+                  color={resource.kind === 'Video' ? '#6a4ba6' : colors.primary}
                 />
                 <Text style={s.muted}>{resource.topic}</Text>
               </View>

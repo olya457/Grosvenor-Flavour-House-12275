@@ -97,8 +97,8 @@ export function RequestSheet({
           <Card
             style={{
               borderStyle: 'dashed',
-              borderColor: '#8daaff77',
-              backgroundColor: '#385aa330',
+              borderColor: '#9dc99a77',
+              backgroundColor: '#669a5530',
             }}
           >
             <Text style={[s.label, { textAlign: 'center' }]}>

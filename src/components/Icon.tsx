@@ -39,7 +39,7 @@ const paths: Partial<Record<IconName, string>> = {
 export function Icon({
   name,
   size = 22,
-  color = '#b1b5c4',
+  color = '#d0ddcb',
   filled = false,
 }: {
   name: IconName;
