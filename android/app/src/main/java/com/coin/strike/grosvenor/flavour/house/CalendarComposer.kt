@@ -1,4 +1,4 @@
-package com.grosvenorcasinoflavourhouse
+package com.coin.strike.grosvenor.flavour.house
 
 import android.content.Intent
 import android.provider.CalendarContract

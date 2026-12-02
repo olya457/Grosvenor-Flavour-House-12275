@@ -51,7 +51,7 @@ export function Events() {
           />
           <View>
             <Text style={[s.label, { fontSize: 9, color: colors.muted }]}>
-              GROSVENOR CASINO
+              GROSVENOR
             </Text>
             <Text style={s.h3}>Flavour House</Text>
           </View>

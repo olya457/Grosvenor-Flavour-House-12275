@@ -82,11 +82,11 @@ export function Venue() {
                 style={{ width: 54, height: 56 }}
               />
               <Text style={[s.h2, s.grow, { fontSize: 21 }]}>
-                Grosvenor Casino
+                Grosvenor Flavour House
               </Text>
             </View>
             <Text style={s.body}>
-              Grosvenor Casino is a renowned venue combining modern elegance,
+              Grosvenor Flavour House is a renowned venue combining modern elegance,
               exceptional hospitality and a vibrant atmosphere. With its stylish
               restaurant and bar, the venue offers an inviting setting to
               explore distinctive flavours, discover British beer and cider
@@ -101,13 +101,13 @@ export function Venue() {
           <Card>
             <Text style={s.h3}>Opening Hours</Text>
             <Segments
-              items={['Tasting Room', 'Casino']}
+              items={['Tasting Room', 'Venue']}
               value={hours}
               onChange={setHours}
             />
             {hours ? (
               <Text style={s.body}>
-                Please confirm current casino opening hours at reception.
+                Please confirm current venue opening hours at reception.
                 Tasting room hours are shown separately.
               </Text>
             ) : (
@@ -238,7 +238,7 @@ export function Venue() {
               <View style={s.grow}>
                 <Text style={s.h3}>Flavour House, Level 1</Text>
                 <Text style={s.body}>
-                  Grosvenor Casino · lift or stairs from the main entrance
+                  Grosvenor Flavour House · lift or stairs from the main entrance
                 </Text>
               </View>
             </View>

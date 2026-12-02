@@ -48,7 +48,7 @@ export function Loader({ onFinish }: { onFinish: () => void }) {
             { fontSize: 36, textAlign: 'center', marginTop: 18 },
           ]}
         >
-          Grosvenor Casino
+          Grosvenor
         </Text>
         <Text
           style={[

@@ -8,7 +8,7 @@ test('shows the local branded loading screen before onboarding', async () => {
   await act(async () => {
     renderer = ReactTestRenderer.create(<App />);
   });
-  expect(JSON.stringify(renderer!.toJSON())).toContain('Grosvenor Casino');
+  expect(JSON.stringify(renderer!.toJSON())).toContain('Grosvenor');
   await act(async () => {
     jest.advanceTimersByTime(5000);
   });

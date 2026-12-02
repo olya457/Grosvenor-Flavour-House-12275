@@ -1,4 +1,4 @@
-# Grosvenor Casino · Flavour House
+# Grosvenor Flavour House
 
 React Native 0.86, TypeScript, React Navigation native stack and bottom tabs. All photography is bundled from `src/assets`.
 
@@ -49,7 +49,7 @@ For Android environments where Gradle cannot find Node, set `NODE_BINARY` to the
 
 There is no venue API or contact destination in the supplied project. Requests are saved locally for presentation at the Venue Desk; they do not reserve inventory or send messages. The app describes them as requests awaiting venue confirmation. Live reservations, seat holds, payments and remote enquiries require a venue backend.
 
-A few food pairings name drinks outside the supplied beer catalogue. Their names remain visible without inventing profiles. The casino's full opening schedule was not supplied, so that tab directs visitors to reception.
+A few food pairings name drinks outside the supplied beer catalogue. Their names remain visible without inventing profiles. The venue's full opening schedule was not supplied, so that tab directs visitors to reception.
 
 ## Structure
 
@@ -77,4 +77,4 @@ The app uses live window dimensions and safe-area insets rather than identifying
 
 Every feature screen has a focus-aware entrance and subtle animated blue/amber background. Onboarding animates between pages. Background loops stop when their screen is unfocused or the app is inactive. Reduce Motion disables movement, including native navigation and sheet transitions.
 
-All 49 retained PNG assets have descriptive `flavour-house-*.png` filenames with no casino wording in filenames. The two unused images, the unused starter-screen dependency and duplicate raw catalogue text fields were removed. Supplied brand text inside images was not altered. Source screens contain no comments or demo pages.
+All 49 retained PNG assets have descriptive `flavour-house-*.png` filenames with consistent naming. The two unused images, the unused starter-screen dependency and duplicate raw catalogue text fields were removed. The entrance image has been regenerated without signage or door logos. Source screens contain no comments or demo pages.
